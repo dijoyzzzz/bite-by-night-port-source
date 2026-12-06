@@ -1,0 +1,2929 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+<Item class="Model" referent="RBX7C739C9CCC68464A99B8AF576CE525BA">
+  <Properties>
+    <Content name="ExplorerIconContent">
+      <null></null>
+    </Content>
+    <token name="LevelOfDetail">0</token>
+    <CoordinateFrame name="ModelMeshCFrame">
+      <X>-2902.04053</X>
+      <Y>29.4309883</Y>
+      <Z>3247.875</Z>
+      <R00>-1.1920929e-07</R00>
+      <R01>0</R01>
+      <R02>1.00000012</R02>
+      <R10>0</R10>
+      <R11>1</R11>
+      <R12>0</R12>
+      <R20>-1.00000012</R20>
+      <R21>0</R21>
+      <R22>-1.1920929e-07</R22>
+    </CoordinateFrame>
+    <SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <Vector3 name="ModelMeshSize">
+      <X>0</X>
+      <Y>0</Y>
+      <Z>0</Z>
+    </Vector3>
+    <token name="ModelStreamingMode">0</token>
+    <bool name="NeedsPivotMigration">false</bool>
+    <Ref name="PrimaryPart">RBXA2A10BCC2EAF4DDD8F14F74A33769C66</Ref>
+    <float name="ScaleFactor">1</float>
+    <SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <SharedString name="SlimNormalizationData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <OptionalCoordinateFrame name="WorldPivotData">
+      <CFrame>
+        <X>-452.936035</X>
+        <Y>226.043976</Y>
+        <Z>37.6658783</Z>
+        <R00>-1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>-1</R22>
+      </CFrame>
+    </OptionalCoordinateFrame>
+    <BinaryString name="AttributesSerialize"><![CDATA[CgAAAAYAAABCUk9LRU4DAA0AAABCYXJyaWNhZGVTaWRlBgAAAAAAAAAABgAAAEJyZWFrcwYA
+AAAAAAAUQA0AAABDQU5fQkFSUklDQURFAwAGAAAARGVzaWduBgAAAAAAAPA/BAAAAEhPTEQD
+AAIAAABIUAYAAAAAAABZQAUAAABIaXRDRAMBBgAAAExPQ0tFRAMABAAAAE9QRU4DAA==]]></BinaryString>
+    <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+    <bool name="DefinesCapabilities">false</bool>
+    <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+    <string name="Name">Door</string>
+    <BinaryString name="SerializedOverrides"></BinaryString>
+    <int64 name="SourceAssetId">-1</int64>
+    <SharedString name="Tags">abIwyzcCXprZp1YFcFf8ww==</SharedString>
+    <UniqueId name="UniqueId">235947033784f9c309e472ec000074a4</UniqueId>
+  </Properties>
+  <Item class="Script" referent="RBX03818D13AD8C486EB8F52BBED5A9D7D6">
+    <Properties>
+      <ProtectedString name="Source"><![CDATA[-- Saved by UniversalSynSaveInstance (Join to Copy Games) https://discord.gg/wx4ThpAsmw
+
+-- [FilteringEnabled] Server Scripts are IMPOSSIBLE to save]]></ProtectedString>
+      <bool name="Disabled">false</bool>
+      <Content name="LinkedSource">
+        <null></null>
+      </Content>
+      <token name="RunContext">0</token>
+      <string name="ScriptGuid">{9CE426AD-A71D-480A-9A78-2E07247C3147}</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Server</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">235947033784f9c309e472ec000074a5</UniqueId>
+    </Properties>
+    <Item class="Folder" referent="RBX2D738CC68115492EB6655DCC13FB8D19">
+      <Properties>
+        <Content name="ExplorerIconContent">
+          <null></null>
+        </Content>
+        <Color3 name="IconTint">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Anims</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074a6</UniqueId>
+      </Properties>
+      <Item class="Animation" referent="RBXB2B99432A26A4E7988481036B972A6BB">
+        <Properties>
+          <Content name="AnimationContent">
+            <uri>rbxassetid://136994322168950</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Idle</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074a7</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Animation" referent="RBXA24ED2CA8ACB469DB6E61064C380C8F7">
+        <Properties>
+          <Content name="AnimationContent">
+            <uri>rbxassetid://114939963316087</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Knock2</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074a8</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Animation" referent="RBXEA3FF1BC48FC4737B2965914272091CF">
+        <Properties>
+          <Content name="AnimationContent">
+            <uri>rbxassetid://90928184913881</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Knockback</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074a9</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Animation" referent="RBX7CB4463A8C6343839D8B1EA3505A19B7">
+        <Properties>
+          <Content name="AnimationContent">
+            <uri>rbxassetid://77230639860658</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Knock1</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074aa</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Animation" referent="RBX2B2E12F4D06047EF87C6E1608271E98A">
+        <Properties>
+          <Content name="AnimationContent">
+            <uri>rbxassetid://109706429111414</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Start</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074ab</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Folder" referent="RBX3048E732627E4BA3BC14335743B28BF6">
+      <Properties>
+        <Content name="ExplorerIconContent">
+          <null></null>
+        </Content>
+        <Color3 name="IconTint">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">SFX</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074ac</UniqueId>
+      </Properties>
+      <Item class="Sound" referent="RBXA27563E3DB50492EB0DC73B50A18B8A8">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <Content name="AudioContent">
+            <uri>rbxassetid://80640598091752</uri>
+          </Content>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">10000</float>
+          <float name="RollOffMinDistance">10</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <double name="TimePosition">0</double>
+          <float name="Volume">1</float>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Hit1</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">102609280988526</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074ad</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBXBABFAAB2A1134BECB62087450EDEA274">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <Content name="AudioContent">
+            <uri>rbxassetid://95197950238273</uri>
+          </Content>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">true</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">10000</float>
+          <float name="RollOffMinDistance">10</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <double name="TimePosition">0</double>
+          <float name="Volume">1</float>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Loop</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">136602989567193</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074ae</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX35B27FACA09B466EAA66676BBA792193">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <Content name="AudioContent">
+            <uri>rbxassetid://72106288979581</uri>
+          </Content>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">10000</float>
+          <float name="RollOffMinDistance">10</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <double name="TimePosition">0</double>
+          <float name="Volume">1</float>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Hit2</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">92282168015180</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074af</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX8C5643A5937C43B4AE6988B408B701A7">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <Content name="AudioContent">
+            <uri>rbxassetid://103694509919158</uri>
+          </Content>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">10000</float>
+          <float name="RollOffMinDistance">10</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <double name="TimePosition">0</double>
+          <float name="Volume">1</float>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Break</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">98127265070386</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074b0</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Sound" referent="RBX9350BBA7B7E14122BA20ECCCACADA571">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <Content name="AudioContent">
+            <uri>rbxassetid://132405267389594</uri>
+          </Content>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">10000</float>
+          <float name="RollOffMinDistance">10</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <double name="TimePosition">0</double>
+          <float name="Volume">1</float>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Start</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">78638058050510</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074b1</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="ScreenGui" referent="RBX995DEB7D06B8436C880EE5E0EBC1B282">
+      <Properties>
+        <bool name="ClipToDeviceSafeArea">true</bool>
+        <int name="DisplayOrder">0</int>
+        <token name="SafeAreaCompatibility">1</token>
+        <token name="ScreenInsets">0</token>
+        <bool name="Enabled">true</bool>
+        <token name="InputSinkEnabled">0</token>
+        <bool name="ResetOnSpawn">true</bool>
+        <token name="ZIndexBehavior">1</token>
+        <bool name="AutoLocalize">true</bool>
+        <Ref name="RootLocalizationTable">null</Ref>
+        <token name="SelectionBehaviorDown">0</token>
+        <token name="SelectionBehaviorLeft">0</token>
+        <token name="SelectionBehaviorRight">0</token>
+        <token name="SelectionBehaviorUp">0</token>
+        <bool name="SelectionGroup">false</bool>
+        <BinaryString name="AttributesSerialize">AgAAAAYAAABBY3RpdmUDAQIAAABIUAYAAAAAAABZQA==</BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Dot</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074b2</UniqueId>
+      </Properties>
+      <Item class="LocalScript" referent="RBX88081FB7EBC1419194183BB5349EB936">
+        <Properties>
+          <ProtectedString name="Source"><![CDATA[-- Saved by UniversalSynSaveInstance (Join to Copy Games) https://discord.gg/wx4ThpAsmw
+
+-- Decompiled with Velocity Script Decompiler
+local v_u_1 = game:GetService("UserInputService")
+local v2 = game:GetService("RunService")
+local v_u_3 = script.Parent.Container.Frame
+local v_u_4 = script.Parent.Container.AbsoluteSize
+local v_u_5 = script.Parent:GetAttribute("HP")
+local v_u_6 = nil
+game.Workspace.CurrentCamera.CameraType = Enum.CameraType.Follow
+local v_u_7 = Vector2.new(0, 0)
+v_u_1.InputChanged:Connect(function(p8)
+    -- upvalues: (ref) v_u_7
+    if p8.KeyCode == Enum.KeyCode.Thumbstick2 then
+        v_u_7 = Vector2.new(p8.Position.X, p8.Position.Y)
+    end
+end)
+local v_u_9 = tick()
+v_u_6 = v2.RenderStepped:Connect(function(p10)
+    -- upvalues: (copy) v_u_1, (ref) v_u_6, (ref) v_u_9, (ref) v_u_5, (ref) v_u_4, (copy) v_u_3, (ref) v_u_7
+    if script.Parent:GetAttribute("Active") == false then
+        game.Workspace.CurrentCamera.CameraType = Enum.CameraType.Custom
+        v_u_1.MouseBehavior = Enum.MouseBehavior.Default
+        v_u_1.MouseIconEnabled = true
+        v_u_6:Disconnect()
+    else
+        if tick() - v_u_9 > 0.1 then
+            v_u_9 = tick()
+            script.Event:FireServer(v_u_5)
+        end
+        if (script.Parent.Container.Frame.AbsolutePosition - (script.Parent.Container.Box.AbsolutePosition + script.Parent.Container.Box.AbsoluteSize / 2)).Magnitude < script.Parent.Container.Box.AbsoluteSize.Magnitude / 3 then
+            local v11 = v_u_5 + 100 * p10
+            v_u_5 = math.clamp(v11, 0, 100)
+        else
+            local v12 = v_u_5 - 175 * p10
+            v_u_5 = math.clamp(v12, 0, 100)
+        end
+        v_u_4 = script.Parent.Container.AbsoluteSize
+        script.Parent.Container.Size = UDim2.new(0, workspace.CurrentCamera.ViewportSize.X, 0, workspace.CurrentCamera.ViewportSize.Y)
+        script.Parent.Container.Position = UDim2.new(0.5, 0, 0.5, 0)
+        v_u_1.MouseBehavior = Enum.MouseBehavior.LockCenter
+        v_u_1.MouseIconEnabled = false
+        game.Workspace.CurrentCamera.CameraType = Enum.CameraType.Scriptable
+        local v13 = v_u_3.Position.X.Offset + v_u_1:GetMouseDelta().X * 3
+        local v14 = v_u_3.Position.Y.Offset + v_u_1:GetMouseDelta().Y * 3
+        local v15 = UDim2.new(0, math.random(-3, 3), 0, math.random(-3, 3))
+        local v16 = v_u_1.TouchEnabled
+        local v17 = v_u_1.GamepadEnabled
+        local _ = v_u_1.KeyboardEnabled
+        if v17 and v_u_7 then
+            v13 = v13 + v_u_7.X * 28
+            v14 = v14 - v_u_7.Y * 28
+        end
+        script.Parent.Container.hpBar.UIGradient.Offset = Vector2.new(v_u_5 / 100 - 0.5, 0)
+        local v18 = v_u_3
+        local v19 = UDim2.new
+        local v20 = v_u_4.X
+        local v21 = math.clamp(v13, 0, v20)
+        local v22 = v_u_4.Y
+        v18.Position = v19(0, v21, 0, (math.clamp(v14, 0, v22))) + v15
+        if v16 then
+            v_u_3.Position = v_u_3.Position:Lerp(UDim2.new(0, v_u_4.X / 2, 0, v_u_4.Y / 2), 0.005)
+        elseif v17 then
+            v_u_3.Position = v_u_3.Position:Lerp(UDim2.new(0, v_u_4.X / 2, 0, v_u_4.Y / 2), 0.005)
+        else
+            v_u_3.Position = v_u_3.Position:Lerp(UDim2.new(0, v_u_4.X / 2, 0, v_u_4.Y / 2), 0.005)
+        end
+        workspace.CurrentCamera.CFrame = workspace.CurrentCamera.CFrame:Lerp(game:GetService("Players").LocalPlayer.Character:FindFirstChild("HumanoidRootPart").CFrame * CFrame.new(0, 2, 5) * CFrame.fromEulerAnglesXYZ(-0.20943951023931956, 0, 0), 0.5)
+        if game:GetService("Players").LocalPlayer.Character then
+            local v23 = next
+            local v24, v25 = game:GetService("Players").LocalPlayer.Character:GetDescendants()
+            for _, v26 in v23, v24, v25 do
+                if v26:IsA("BasePart") then
+                    v26.LocalTransparencyModifier = v26.Transparency
+                end
+            end
+        end
+    end
+end)
+v_u_3.Position = UDim2.new(0, v_u_4.X / 2, 0, v_u_4.Y / 2)
+script.Event.OnClientEvent:Connect(function(p27, _)
+    -- upvalues: (ref) v_u_5, (copy) v_u_3, (ref) v_u_4
+    if p27 == "Bump" then
+        script.Event:FireServer(v_u_5)
+        v_u_3.Position = UDim2.new(0, Random.new():NextNumber(0, v_u_4.X), 0, Random.new():NextNumber(0, v_u_4.Y))
+    elseif p27 == "Update" then
+        script.Event:FireServer(v_u_5)
+    end
+end)
+script.Parent:GetAttributeChangedSignal("Active"):Connect(function()
+    -- upvalues: (ref) v_u_6, (copy) v_u_1
+    if script.Parent:GetAttribute("Active") == false then
+        v_u_6:Disconnect()
+        game.Workspace.CurrentCamera.CameraType = Enum.CameraType.Custom
+        v_u_1.MouseBehavior = Enum.MouseBehavior.Default
+        v_u_1.MouseIconEnabled = true
+    end
+end)]]></ProtectedString>
+          <bool name="Disabled">false</bool>
+          <Content name="LinkedSource">
+            <null></null>
+          </Content>
+          <token name="RunContext">0</token>
+          <string name="ScriptGuid">{635C7FE3-3F34-4F99-982F-54DB6C9DB78E}</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Main</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074b3</UniqueId>
+        </Properties>
+        <Item class="RemoteEvent" referent="RBX6B2DDD0CD3BE428B816F83673AE9FF30">
+          <Properties>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Event</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">235947033784f9c309e472ec000074b4</UniqueId>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Script" referent="RBX75D2C1FD9CA94000A72EA5937C9988F6">
+        <Properties>
+          <ProtectedString name="Source"><![CDATA[-- Saved by UniversalSynSaveInstance (Join to Copy Games) https://discord.gg/wx4ThpAsmw
+
+-- [FilteringEnabled] Server Scripts are IMPOSSIBLE to save]]></ProtectedString>
+          <bool name="Disabled">false</bool>
+          <Content name="LinkedSource">
+            <null></null>
+          </Content>
+          <token name="RunContext">0</token>
+          <string name="ScriptGuid">{0BB40741-05F1-4F73-8C89-EA71F45F0D3B}</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Server</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074b5</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Frame" referent="RBX66B084703CC84840B327922A5A3C43F4">
+        <Properties>
+          <token name="Style">0</token>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">1</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Container</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074b6</UniqueId>
+        </Properties>
+        <Item class="Frame" referent="RBX39F4499F1F08401C8A1F17E698452D53">
+          <Properties>
+            <token name="Style">0</token>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0.5</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.300000012</XS>
+              <XO>0</XO>
+              <YS>0.300000012</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Box</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">235947033784f9c309e472ec000074b7</UniqueId>
+          </Properties>
+          <Item class="UIStroke" referent="RBX8060CE2BBCB041A3994E62274970C2C4">
+            <Properties>
+              <token name="ApplyStrokeMode">0</token>
+              <UDim name="BorderOffset">
+                <S>0</S>
+                <O>0</O>
+              </UDim>
+              <token name="BorderStrokePosition">2</token>
+              <Color3 name="Color">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <bool name="Enabled">true</bool>
+              <token name="LineJoinMode">0</token>
+              <token name="StrokeSizingMode">1</token>
+              <float name="Thickness">0.0199999996</float>
+              <float name="Transparency">0.5</float>
+              <int name="ZIndex">1</int>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIStroke</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">235947033784f9c309e472ec000074b8</UniqueId>
+            </Properties>
+          </Item>
+          <Item class="UICorner" referent="RBX90D2A8C315444E56A71ADAD7F0195CF1">
+            <Properties>
+              <UDim name="BottomLeftRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="BottomRightRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="TopLeftRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="TopRightRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UICorner</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">235947033784f9c309e472ec000074b9</UniqueId>
+            </Properties>
+          </Item>
+          <Item class="UIAspectRatioConstraint" referent="RBXB23EF8C17FDB4755BD3229C350CE5675">
+            <Properties>
+              <float name="AspectRatio">1</float>
+              <token name="AspectType">0</token>
+              <token name="DominantAxis">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIAspectRatioConstraint</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">235947033784f9c309e472ec000074ba</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="Frame" referent="RBXD0F573B5608041748F906ADD93472E74">
+          <Properties>
+            <token name="Style">0</token>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">0</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0.5</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.0250000004</XS>
+              <XO>0</XO>
+              <YS>0.0250000004</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Frame</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">235947033784f9c309e472ec000074bb</UniqueId>
+          </Properties>
+          <Item class="UICorner" referent="RBX8AB9FB705E3D44FBBB3DFAC11F584F50">
+            <Properties>
+              <UDim name="BottomLeftRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="BottomRightRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="TopLeftRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="TopRightRadius">
+                <S>1</S>
+                <O>0</O>
+              </UDim>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UICorner</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">235947033784f9c309e472ec000074bc</UniqueId>
+            </Properties>
+          </Item>
+          <Item class="UIAspectRatioConstraint" referent="RBXDCF63E4899224E3CAA0A9AAA55D2CAFC">
+            <Properties>
+              <float name="AspectRatio">1</float>
+              <token name="AspectType">0</token>
+              <token name="DominantAxis">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIAspectRatioConstraint</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">235947033784f9c309e472ec000074bd</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="Frame" referent="RBXAD8383915E224B9084CFB8D478B89307">
+          <Properties>
+            <token name="Style">0</token>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">0.5</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0.300000012</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.125</XS>
+              <XO>0</XO>
+              <YS>0.150000006</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">hpBar</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">235947033784f9c309e472ec000074be</UniqueId>
+          </Properties>
+          <Item class="UIGradient" referent="RBX6C1CD5CED0604CED913621DE684C0B27">
+            <Properties>
+              <ColorSequence name="Color">0 1 1 1 0 0.499 1 1 1 0 0.5 0.172549 0.172549 0.172549 0 1 0.172549 0.172549 0.172549 0 </ColorSequence>
+              <bool name="Enabled">true</bool>
+              <Vector2 name="Offset">
+                <X>0.5</X>
+                <Y>0</Y>
+              </Vector2>
+              <float name="Rotation">0</float>
+              <float name="Scale">1</float>
+              <token name="TileMode">0</token>
+              <NumberSequence name="Transparency">0 0 0 1 0 0 </NumberSequence>
+              <token name="Type">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIGradient</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">235947033784f9c309e472ec000074bf</UniqueId>
+            </Properties>
+          </Item>
+          <Item class="UIAspectRatioConstraint" referent="RBX5E6F75B7A74C4520BD381AE33D533D6A">
+            <Properties>
+              <float name="AspectRatio">25</float>
+              <token name="AspectType">0</token>
+              <token name="DominantAxis">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIAspectRatioConstraint</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">235947033784f9c309e472ec000074c0</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+    </Item>
+    <Item class="ObjectValue" referent="RBX9BE613352F664F3C9D4BC7C7BDC9834F">
+      <Properties>
+        <Ref name="Value">null</Ref>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">UI</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074c1</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="Animation" referent="RBX9413F93C8FB747E39ADCB7DF548885B8">
+      <Properties>
+        <Content name="AnimationContent">
+          <uri>rbxassetid://91754431392303</uri>
+        </Content>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Bash</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074c2</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="Folder" referent="RBX2377BAD4F21348F18EE6CD1AD73A9CA4">
+    <Properties>
+      <Content name="ExplorerIconContent">
+        <null></null>
+      </Content>
+      <Color3 name="IconTint">
+        <R>0</R>
+        <G>0</G>
+        <B>0</B>
+      </Color3>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Types</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">235947033784f9c309e472ec000074c3</UniqueId>
+    </Properties>
+    <Item class="Folder" referent="RBX3C48D64599F04A0595C0F1DADFC05D56">
+      <Properties>
+        <Content name="ExplorerIconContent">
+          <null></null>
+        </Content>
+        <Color3 name="IconTint">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">1</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074c4</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="PackageLink" referent="RBXF30906F9F52545D69EF1009E9B5E20CB">
+    <Properties>
+      <bool name="AutoUpdate">true</bool>
+      <string name="DefaultName"></string>
+      <int name="ModifiedState">1</int>
+      <Content name="PackageContentSerialize">
+        <uri>rbxassetid://139504383079735</uri>
+      </Content>
+      <BinaryString name="SerializedDefaultAttributes"></BinaryString>
+      <int64 name="VersionIdSerialize">374</int64>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">PackageLink</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">235947033784f9c309e472ec000074c5</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Model" referent="RBXDB032D3C80F74ED192D52DFCA0DD73BB">
+    <Properties>
+      <Content name="ExplorerIconContent">
+        <null></null>
+      </Content>
+      <token name="LevelOfDetail">0</token>
+      <CoordinateFrame name="ModelMeshCFrame">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <Vector3 name="ModelMeshSize">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <token name="ModelStreamingMode">0</token>
+      <bool name="NeedsPivotMigration">false</bool>
+      <Ref name="PrimaryPart">null</Ref>
+      <float name="ScaleFactor">1</float>
+      <SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <SharedString name="SlimNormalizationData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <OptionalCoordinateFrame name="WorldPivotData">
+        <CFrame>
+          <X>NAN</X>
+          <Y>NAN</Y>
+          <Z>NAN</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>-1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>-1</R22>
+        </CFrame>
+      </OptionalCoordinateFrame>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Door</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">235947033784f9c309e472ec000074c6</UniqueId>
+    </Properties>
+    <Item class="Highlight" referent="RBX7E233C38AEAA4C2096F6B9B443830DC8">
+      <Properties>
+        <Ref name="Adornee">RBX4A22E8396ABE45D29F3CE414A1F5A804</Ref>
+        <token name="DepthMode">1</token>
+        <bool name="Enabled">false</bool>
+        <Color3 name="FillColor">
+          <R>1</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <float name="FillTransparency">0.800000012</float>
+        <Color3 name="OutlineColor">
+          <R>1</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <float name="OutlineTransparency">0.5</float>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Highlight</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074c7</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="MeshPart" referent="RBX4A22E8396ABE45D29F3CE414A1F5A804">
+      <Properties>
+        <bool name="DoubleSided">false</bool>
+        <bool name="HasJointOffset">false</bool>
+        <bool name="HasSkinnedMesh">false</bool>
+        <Vector3 name="InitialSize">
+          <X>2.95217896</X>
+          <Y>22.2595787</Y>
+          <Z>12.2742462</Z>
+        </Vector3>
+        <Vector3 name="JointOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Content name="MeshContent">
+          <uri>rbxassetid://92525089547982</uri>
+        </Content>
+        <BinaryString name="PhysicsData"></BinaryString>
+        <token name="RenderFidelity">0</token>
+        <Content name="TextureContent">
+          <null></null>
+        </Content>
+        <int name="VertexCount">328</int>
+        <SharedString name="AeroMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <token name="FluidFidelityInternal">0</token>
+        <bool name="InertiaMigrated">false</bool>
+        <SharedString name="PhysicalConfigData">+qv2o0HSW+htH+ALwYQpiw==</SharedString>
+        <Vector3 name="UnscaledCofm">
+          <X>-0.00363761652</X>
+          <Y>0.540555</Y>
+          <Z>0.090360269</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaDiags">
+          <X>19114.9219</X>
+          <Y>4484.28564</Y>
+          <Z>14747.3057</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaOffDiags">
+          <X>-3.24702454</X>
+          <Y>-1.44567621</Y>
+          <Z>-98.9691849</Z>
+        </Vector3>
+        <float name="UnscaledVolume">341.358704</float>
+        <bool name="Anchored">false</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.936127</X>
+          <Y>225.905975</Y>
+          <Z>37.5979004</Z>
+          <R00>0</R00>
+          <R01>0</R01>
+          <R02>-1</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>1</R20>
+          <R21>0</R21>
+          <R22>0</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">true</bool>
+        <bool name="CanQuery">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1.05800581</X>
+          <Y>7.97741747</Y>
+          <Z>4.39886093</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Door</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">78381808962691</int64>
+        <SharedString name="Tags">jhvOILCiDkddAzVaDZ6Drg==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074c8</UniqueId>
+      </Properties>
+      <Item class="Weld" referent="RBXEA6819F45E224C6E8F02F7E0F60F2E02">
+        <Properties>
+          <CoordinateFrame name="C0">
+            <X>-0.0675506592</X>
+            <Y>0.0209321976</Y>
+            <Z>9.15527344e-05</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX552D35C78BBB46518A46055EE3DDE505</Ref>
+          <Ref name="Part1">RBX4A22E8396ABE45D29F3CE414A1F5A804</Ref>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Door</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074c9</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="SurfaceAppearance" referent="RBX0F96346E457E4EE7920FD842607D1738">
+        <Properties>
+          <token name="AlphaMode">0</token>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="ColorMapContent">
+            <uri>rbxassetid://89064025666150</uri>
+          </Content>
+          <Content name="EmissiveMaskContent">
+            <null></null>
+          </Content>
+          <float name="EmissiveStrength">1</float>
+          <Color3 name="EmissiveTint">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="MetalnessMapContent">
+            <uri>rbxassetid://104845059045374</uri>
+          </Content>
+          <Content name="NormalMapContent">
+            <uri>rbxassetid://83481208414621</uri>
+          </Content>
+          <token name="ResampleMode">0</token>
+          <Content name="RoughnessMapContent">
+            <uri>rbxassetid://131889931595817</uri>
+          </Content>
+          <int name="SurfaceSlot">-1</int>
+          <Content name="TexturePackContent">
+            <uri>rbxassetid://139935206604757</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">SurfaceAppearance</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074ca</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="MeshPart" referent="RBX552D35C78BBB46518A46055EE3DDE505">
+      <Properties>
+        <bool name="DoubleSided">false</bool>
+        <bool name="HasJointOffset">false</bool>
+        <bool name="HasSkinnedMesh">false</bool>
+        <Vector3 name="InitialSize">
+          <X>3.45495605</X>
+          <Y>48.328186</Y>
+          <Z>26.6488495</Z>
+        </Vector3>
+        <Vector3 name="JointOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Content name="MeshContent">
+          <uri>rbxassetid://123252352845934</uri>
+        </Content>
+        <BinaryString name="PhysicsData"></BinaryString>
+        <token name="RenderFidelity">0</token>
+        <Content name="TextureContent">
+          <null></null>
+        </Content>
+        <int name="VertexCount">68</int>
+        <SharedString name="AeroMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <token name="FluidFidelityInternal">0</token>
+        <bool name="InertiaMigrated">false</bool>
+        <SharedString name="PhysicalConfigData">+qv2o0HSW+htH+ALwYQpiw==</SharedString>
+        <Vector3 name="UnscaledCofm">
+          <X>-0.0137692112</X>
+          <Y>2.1441586</Y>
+          <Z>0.128018335</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaDiags">
+          <X>789869.938</X>
+          <Y>208333.781</Y>
+          <Z>586334.312</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaOffDiags">
+          <X>2.25354362</X>
+          <Y>-9.88321018</Y>
+          <Z>1166.87805</Z>
+        </Vector3>
+        <float name="UnscaledVolume">3229.6936</float>
+        <bool name="Anchored">false</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.936035</X>
+          <Y>225.88504</Y>
+          <Z>37.665451</Z>
+          <R00>0</R00>
+          <R01>0</R01>
+          <R02>-1</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>1</R20>
+          <R21>0</R21>
+          <R22>0</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>0.655720353</X>
+          <Y>9.17226601</Y>
+          <Z>5.05771828</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Door Base</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">87421657827112</int64>
+        <SharedString name="Tags">C56EemIzlPkOoBaA69+l2A==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074cb</UniqueId>
+      </Properties>
+      <Item class="SurfaceAppearance" referent="RBXFE43693449CE419E8838BFDBE8EE6166">
+        <Properties>
+          <token name="AlphaMode">0</token>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="ColorMapContent">
+            <uri>rbxassetid://89217613317150</uri>
+          </Content>
+          <Content name="EmissiveMaskContent">
+            <null></null>
+          </Content>
+          <float name="EmissiveStrength">1</float>
+          <Color3 name="EmissiveTint">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="MetalnessMapContent">
+            <uri>rbxassetid://82984957886602</uri>
+          </Content>
+          <Content name="NormalMapContent">
+            <uri>rbxassetid://122550943741293</uri>
+          </Content>
+          <token name="ResampleMode">0</token>
+          <Content name="RoughnessMapContent">
+            <uri>rbxassetid://70732285188560</uri>
+          </Content>
+          <int name="SurfaceSlot">-1</int>
+          <Content name="TexturePackContent">
+            <uri>rbxassetid://138256658478059</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">SurfaceAppearance</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074cc</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Motor6D" referent="RBXAE61412A6A2942A686B95D63E66A05E0">
+        <Properties>
+          <float name="DesiredAngle">0</float>
+          <float name="MaxVelocity">1</float>
+          <CoordinateFrame name="C0">
+            <X>-0.000274658203</X>
+            <Y>-0.129241943</Y>
+            <Z>2.16700745</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>1</R02>
+            <R10>-1</R10>
+            <R11>0</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>-1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0.300003052</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>1</R02>
+            <R10>-1</R10>
+            <R11>0</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>-1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX552D35C78BBB46518A46055EE3DDE505</Ref>
+          <Ref name="Part1">RBXBA88C49B187C42D398857199FFEED0DA</Ref>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Door Handle</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074cd</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="MeshPart" referent="RBX40F07D19D63A430DA9F540F4A8153593">
+      <Properties>
+        <bool name="DoubleSided">false</bool>
+        <bool name="HasJointOffset">false</bool>
+        <bool name="HasSkinnedMesh">false</bool>
+        <Vector3 name="InitialSize">
+          <X>6.80895996</X>
+          <Y>49.9999962</Y>
+          <Z>29.3743439</Z>
+        </Vector3>
+        <Vector3 name="JointOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Content name="MeshContent">
+          <uri>rbxassetid://132408331954550</uri>
+        </Content>
+        <BinaryString name="PhysicsData"></BinaryString>
+        <token name="RenderFidelity">0</token>
+        <Content name="TextureContent">
+          <null></null>
+        </Content>
+        <int name="VertexCount">80</int>
+        <SharedString name="AeroMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <token name="FluidFidelityInternal">0</token>
+        <bool name="InertiaMigrated">false</bool>
+        <SharedString name="PhysicalConfigData">+qv2o0HSW+htH+ALwYQpiw==</SharedString>
+        <Vector3 name="UnscaledCofm">
+          <X>1.897694e-09</X>
+          <Y>10.1426544</Y>
+          <Z>9.76978208e-06</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaDiags">
+          <X>375472.781</X>
+          <Y>181192.812</Y>
+          <Z>202756.141</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaOffDiags">
+          <X>-2.79960714e-05</X>
+          <Y>-1.6603297</Y>
+          <Z>-0.0170513503</Z>
+        </Vector3>
+        <float name="UnscaledVolume">1037.4281</float>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.936035</X>
+          <Y>226.044037</Y>
+          <Z>37.665451</Z>
+          <R00>0</R00>
+          <R01>0</R01>
+          <R02>-1</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>1</R20>
+          <R21>0</R21>
+          <R22>0</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">false</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1.29228091</X>
+          <Y>9.48956108</Y>
+          <Z>5.57499266</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Door Frame</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">136051368473135</int64>
+        <SharedString name="Tags">C56EemIzlPkOoBaA69+l2A==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074ce</UniqueId>
+      </Properties>
+      <Item class="SurfaceAppearance" referent="RBXB1023E6012034B458F58220C497BC4D8">
+        <Properties>
+          <token name="AlphaMode">0</token>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="ColorMapContent">
+            <uri>rbxassetid://82945498977433</uri>
+          </Content>
+          <Content name="EmissiveMaskContent">
+            <null></null>
+          </Content>
+          <float name="EmissiveStrength">1</float>
+          <Color3 name="EmissiveTint">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="MetalnessMapContent">
+            <uri>rbxassetid://101176670727693</uri>
+          </Content>
+          <Content name="NormalMapContent">
+            <uri>rbxassetid://79152099277565</uri>
+          </Content>
+          <token name="ResampleMode">0</token>
+          <Content name="RoughnessMapContent">
+            <uri>rbxassetid://77700728808801</uri>
+          </Content>
+          <int name="SurfaceSlot">-1</int>
+          <Content name="TexturePackContent">
+            <uri>rbxassetid://95993391657928</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">SurfaceAppearance</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074cf</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Motor6D" referent="RBX63ACB095F519437B85C372A1647A97CA">
+        <Properties>
+          <float name="DesiredAngle">0</float>
+          <float name="MaxVelocity">9.99999996e+11</float>
+          <CoordinateFrame name="C0">
+            <X>0</X>
+            <Y>-0.15899992</Y>
+            <Z>-2.19999695</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>-0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>1</R12>
+            <R20>0</R20>
+            <R21>-1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0</X>
+            <Y>7.27181941e-08</Y>
+            <Z>-2.19999695</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>-0</R02>
+            <R10>0</R10>
+            <R11>0</R11>
+            <R12>1</R12>
+            <R20>0</R20>
+            <R21>-1</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <bool name="Enabled">true</bool>
+          <Ref name="Part0">RBX40F07D19D63A430DA9F540F4A8153593</Ref>
+          <Ref name="Part1">RBX552D35C78BBB46518A46055EE3DDE505</Ref>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Door Base</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074d0</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="MeshPart" referent="RBXBA88C49B187C42D398857199FFEED0DA">
+      <Properties>
+        <bool name="DoubleSided">false</bool>
+        <bool name="HasJointOffset">false</bool>
+        <bool name="HasSkinnedMesh">false</bool>
+        <Vector3 name="InitialSize">
+          <X>6.04665375</X>
+          <Y>1.0293541</Y>
+          <Z>4.26152039</Z>
+        </Vector3>
+        <Vector3 name="JointOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Content name="MeshContent">
+          <uri>rbxassetid://105900711819762</uri>
+        </Content>
+        <BinaryString name="PhysicsData"></BinaryString>
+        <token name="RenderFidelity">0</token>
+        <Content name="TextureContent">
+          <null></null>
+        </Content>
+        <int name="VertexCount">186</int>
+        <SharedString name="AeroMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <token name="FluidFidelityInternal">0</token>
+        <bool name="InertiaMigrated">false</bool>
+        <SharedString name="PhysicalConfigData">+qv2o0HSW+htH+ALwYQpiw==</SharedString>
+        <Vector3 name="UnscaledCofm">
+          <X>0.000832458201</X>
+          <Y>-0.00299636764</Y>
+          <Z>0.810549855</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaDiags">
+          <X>8.28268909</X>
+          <Y>31.2263527</Y>
+          <Z>23.4319725</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaOffDiags">
+          <X>-2.04932621e-05</X>
+          <Y>-0.00384672056</Y>
+          <Z>-0.0127233313</Z>
+        </Vector3>
+        <float name="UnscaledVolume">5.76456594</float>
+        <bool name="Anchored">false</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-454.80304</X>
+          <Y>225.755798</Y>
+          <Z>37.6651764</Z>
+          <R00>0</R00>
+          <R01>0</R01>
+          <R02>-1</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>1</R20>
+          <R21>0</R21>
+          <R22>0</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1.14760184</X>
+          <Y>0.195362389</Y>
+          <Z>0.808799207</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Door Handle</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">140094310734472</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074d1</UniqueId>
+      </Properties>
+      <Item class="SurfaceAppearance" referent="RBX5565AEBD17314616BC2768B24A294043">
+        <Properties>
+          <token name="AlphaMode">0</token>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="ColorMapContent">
+            <uri>rbxassetid://90155185326681</uri>
+          </Content>
+          <Content name="EmissiveMaskContent">
+            <null></null>
+          </Content>
+          <float name="EmissiveStrength">1</float>
+          <Color3 name="EmissiveTint">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="MetalnessMapContent">
+            <uri>rbxassetid://87610840841280</uri>
+          </Content>
+          <Content name="NormalMapContent">
+            <uri>rbxassetid://71495216524237</uri>
+          </Content>
+          <token name="ResampleMode">0</token>
+          <Content name="RoughnessMapContent">
+            <uri>rbxassetid://103034563761091</uri>
+          </Content>
+          <int name="SurfaceSlot">-1</int>
+          <Content name="TexturePackContent">
+            <uri>rbxassetid://111847538288831</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">SurfaceAppearance</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074d2</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="MeshPart" referent="RBX34DA32CE49D7445191592672BBF94B9D">
+      <Properties>
+        <bool name="DoubleSided">false</bool>
+        <bool name="HasJointOffset">false</bool>
+        <bool name="HasSkinnedMesh">false</bool>
+        <Vector3 name="InitialSize">
+          <X>3.13615417</X>
+          <Y>23.029604</Y>
+          <Z>13.5296021</Z>
+        </Vector3>
+        <Vector3 name="JointOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Content name="MeshContent">
+          <uri>rbxassetid://136001792197145</uri>
+        </Content>
+        <BinaryString name="PhysicsData"></BinaryString>
+        <token name="RenderFidelity">0</token>
+        <Content name="TextureContent">
+          <null></null>
+        </Content>
+        <int name="VertexCount">80</int>
+        <SharedString name="AeroMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <token name="FluidFidelityInternal">0</token>
+        <bool name="InertiaMigrated">false</bool>
+        <SharedString name="PhysicalConfigData">+qv2o0HSW+htH+ALwYQpiw==</SharedString>
+        <Vector3 name="UnscaledCofm">
+          <X>1.71117769e-08</X>
+          <Y>4.67160463</Y>
+          <Z>3.66232234e-05</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaDiags">
+          <X>7783.28516</X>
+          <Y>3755.99902</Y>
+          <Z>4202.99121</Z>
+        </Vector3>
+        <Vector3 name="UnscaledVolInertiaOffDiags">
+          <X>1.01190153e-05</X>
+          <Y>-0.0344066881</Y>
+          <Z>0.00376911554</Z>
+        </Vector3>
+        <float name="UnscaledVolume">101.369873</float>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.935791</X>
+          <Y>226.043976</Y>
+          <Z>37.6999969</Z>
+          <R00>0</R00>
+          <R01>0</R01>
+          <R02>-1</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>1</R20>
+          <R21>0</R21>
+          <R22>0</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">false</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">0</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1.51699054</X>
+          <Y>8.25337982</Y>
+          <Z>4.84875679</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Frame</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">83516148431959</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074d3</UniqueId>
+      </Properties>
+      <Item class="SurfaceAppearance" referent="RBX2AF141B159E342C88EBE20C7C88BA12F">
+        <Properties>
+          <token name="AlphaMode">0</token>
+          <Color3 name="Color">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="ColorMapContent">
+            <uri>rbxassetid://102290375944621</uri>
+          </Content>
+          <Content name="EmissiveMaskContent">
+            <null></null>
+          </Content>
+          <float name="EmissiveStrength">1</float>
+          <Color3 name="EmissiveTint">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="MetalnessMapContent">
+            <uri>rbxassetid://95378480067354</uri>
+          </Content>
+          <Content name="NormalMapContent">
+            <uri>rbxassetid://113090213625641</uri>
+          </Content>
+          <token name="ResampleMode">0</token>
+          <Content name="RoughnessMapContent">
+            <uri>rbxassetid://88867573256350</uri>
+          </Content>
+          <int name="SurfaceSlot">-1</int>
+          <Content name="TexturePackContent">
+            <uri>rbxassetid://134331769977302</uri>
+          </Content>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">SurfaceAppearance</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074d4</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX9D54D12EBCC7450EB41F8FED4DA42FC1">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.935791</X>
+          <Y>224.043976</Y>
+          <Z>39.665451</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">false</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">0</float>
+        <float name="LeftParamB">0</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">0</float>
+        <float name="RightParamB">0</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>2</X>
+          <Y>2</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Position1</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074d5</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBXF38846266CA14DDC958A3BEE518D9369">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">0</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.935791</X>
+          <Y>224.043976</Y>
+          <Z>35.66539</Z>
+          <R00>-1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>-1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">false</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">0</float>
+        <float name="LeftParamB">0</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">0</float>
+        <float name="RightParamB">0</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>2</X>
+          <Y>2</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Position2</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074d6</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBXA2A10BCC2EAF4DDD8F14F74A33769C66">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">1</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.936035</X>
+          <Y>226.043976</Y>
+          <Z>37.6658783</Z>
+          <R00>-1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>-1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>1</X>
+          <Y>1</Y>
+          <Z>1</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Root</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074d7</UniqueId>
+      </Properties>
+      <Item class="Sound" referent="RBX17A4F6BB114C4483B8378C0E6F398D9D">
+        <Properties>
+          <bool name="AcousticSimulationEnabled">true</bool>
+          <Content name="AudioContent">
+            <uri>rbxassetid://110472153443677</uri>
+          </Content>
+          <NumberRange name="LoopRegion">0 60000 </NumberRange>
+          <bool name="Looped">false</bool>
+          <bool name="PlayOnRemove">false</bool>
+          <NumberRange name="PlaybackRegion">0 60000 </NumberRange>
+          <bool name="PlaybackRegionsEnabled">false</bool>
+          <float name="PlaybackSpeed">1</float>
+          <bool name="Playing">false</bool>
+          <float name="RollOffMaxDistance">10000</float>
+          <float name="RollOffMinDistance">10</float>
+          <token name="RollOffMode">0</token>
+          <Ref name="SoundGroup">null</Ref>
+          <double name="TimePosition">0</double>
+          <float name="Volume">0.5</float>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Barge</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">79794314477892</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074d8</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX2109E849DFAA4E96AED75DFF19859904">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Attachment</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074d9</UniqueId>
+        </Properties>
+        <Item class="ProximityPrompt" referent="RBXA6E3339B4A4D45BBA18C411DB2E5F41D">
+          <Properties>
+            <string name="ActionText">Barricade</string>
+            <bool name="AutoLocalize">true</bool>
+            <bool name="ClickablePrompt">true</bool>
+            <bool name="Enabled">true</bool>
+            <token name="Exclusivity">0</token>
+            <token name="GamepadKeyCode">1000</token>
+            <float name="HoldDuration">0</float>
+            <token name="KeyboardKeyCode">102</token>
+            <float name="MaxActivationDistance">7.5</float>
+            <float name="MaxIndicatorDistance">0</float>
+            <string name="ObjectText"></string>
+            <bool name="RequiresLineOfSight">false</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="Style">1</token>
+            <Vector2 name="UIOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">ProximityPrompt</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">235947033784f9c309e472ec000074da</UniqueId>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBXB1EB4A824FBC4C9B8CA9791809CF2E21">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">1</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">true</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-452.936035</X>
+          <Y>226.043976</Y>
+          <Z>37.6658783</Z>
+          <R00>-1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>-1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">272</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>10</X>
+          <Y>10</Y>
+          <Z>15</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Trigger</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074db</UniqueId>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBXDD73F555C5364D3AB844180ABE349448">
+      <Properties>
+        <token name="shape">1</token>
+        <token name="formFactorRaw">1</token>
+        <bool name="Anchored">true</bool>
+        <bool name="AudioCanCollide">false</bool>
+        <float name="BackParamA">-0.5</float>
+        <float name="BackParamB">0.5</float>
+        <token name="BackSurface">0</token>
+        <token name="BackSurfaceInput">0</token>
+        <float name="BottomParamA">-0.5</float>
+        <float name="BottomParamB">0.5</float>
+        <token name="BottomSurface">0</token>
+        <token name="BottomSurfaceInput">0</token>
+        <CoordinateFrame name="CFrame">
+          <X>-455.060791</X>
+          <Y>225.918976</Y>
+          <Z>37.66539</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanQuery">true</bool>
+        <bool name="CanTouch">true</bool>
+        <bool name="CastShadow">true</bool>
+        <string name="CollisionGroup">Default</string>
+        <int name="CollisionGroupId">0</int>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <PhysicalProperties name="CustomPhysicalProperties">
+          <CustomPhysics>false</CustomPhysics>
+        </PhysicalProperties>
+        <bool name="EnableFluidForces">true</bool>
+        <float name="FrontParamA">-0.5</float>
+        <float name="FrontParamB">0.5</float>
+        <token name="FrontSurface">0</token>
+        <token name="FrontSurfaceInput">0</token>
+        <float name="LeftParamA">-0.5</float>
+        <float name="LeftParamB">0.5</float>
+        <token name="LeftSurface">0</token>
+        <token name="LeftSurfaceInput">0</token>
+        <bool name="Locked">false</bool>
+        <bool name="Massless">true</bool>
+        <token name="Material">256</token>
+        <string name="MaterialVariantSerialized"></string>
+        <CoordinateFrame name="PivotOffset">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <float name="Reflectance">0</float>
+        <float name="RightParamA">-0.5</float>
+        <float name="RightParamB">0.5</float>
+        <token name="RightSurface">0</token>
+        <token name="RightSurfaceInput">0</token>
+        <int name="RootPriority">0</int>
+        <Vector3 name="RotVelocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <float name="TopParamA">-0.5</float>
+        <float name="TopParamB">0.5</float>
+        <token name="TopSurface">0</token>
+        <token name="TopSurfaceInput">0</token>
+        <float name="Transparency">1</float>
+        <Vector3 name="Velocity">
+          <X>0</X>
+          <Y>0</Y>
+          <Z>0</Z>
+        </Vector3>
+        <Vector3 name="size">
+          <X>0.0924425125</X>
+          <Y>7.94724226</Y>
+          <Z>0.316999018</Z>
+        </Vector3>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">VFX</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">235947033784f9c309e472ec000074dc</UniqueId>
+      </Properties>
+      <Item class="Attachment" referent="RBXD785D4D1373442C9879E91E9010D1CDB">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0.456801176</Y>
+            <Z>-3.01997375</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">2</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074dd</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX622C3D8081DB44DB9A1A2E615FED824B">
+        <Properties>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0.456801176</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="Visible">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">1</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">235947033784f9c309e472ec000074de</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+</Item>
+<SharedStrings>
+  <SharedString md5="C56EemIzlPkOoBaA69+l2A==">V2FsbA==</SharedString>
+  <SharedString md5="EB3l0QdgDqkxHtwNqOQCbQ==">Q09NQkFUAEVuYWJsZWRDbGllbnRNb3ZlbWVudABTbG93U3RvcA==</SharedString>
+  <SharedString md5="E6EQfuJYek5+EkfnrykJnA==">Rmlyc3RQZXJzb25WaXNpYmxlAEludmlz</SharedString>
+  <SharedString md5="GY4QruwUgK0+vtXdUQBikw==">VFJBUA==</SharedString>
+  <SharedString md5="IPVWnf7WYG/fNUCV5NnTVQ==">Tm9GYWNl</SharedString>
+  <SharedString md5="I5pVKsBVNUzHFUvhvdu+0A==">Um9vZg==</SharedString>
+  <SharedString md5="I7PLuRwQ9o5EBmtkdLAbnw==">UmJ4RGVmYXVsdFZvaWNlRW1pdHRlcg==</SharedString>
+  <SharedString md5="KphNwuFLTQqCXaKJbyF/PQ==">Q1NHUEhTCAAAAAIAKLUv/WCcBH0QAMQQCwAAAG+yDhgAWQEAACw0BQAA6sn/wQBC+L7gcwjC
+G8X/QT7YcwhCUG63KAq8Z7XPs1Rbd92iuLotLSi8blHuu21poXLbVZRu+SyFxV0X5XdbLQCy
+vgAAgLcAwzxAYI85pNi/PtqudxJAlg6JuM5/9mwIQYTLf8GPNdDYOpNOrcxzCEFoYwrXv2DP
+PEAI8bNdQIsvVgtAHGWtH3KIFNA4dwhBI9aExdRziEGFinELQPOQ70BZO4D52T5w+otAACDN
+uh8p/p9BISn4voerzMSto1qqzEHr0X+F/59mY62KdRV+oi2xzMKtzEH9CN+OGdGwETs48xAA
+raA58007APBBO0QR4zwAAJC3YhaRQYC+qKEOYUlS2GM3sFIgYpM2QWiGCEyFaTPnvoPjTuDS
++AD/WHJJuvlSNFAdaBYUmx2Pkrod3gcpcWb7ZGI6zjFnAYxf6NActkb1SkgWtoUJnODqK1/K
+Kci+OmjOTY/0UMC3Or11btqG/hv32iKM8+ab9Y8dFgYLG8K7rbhaScxFjgb2OUnhD8NW676W
+yZo18jXhkbYIV8xrhJ/oTfxM7GjY3n4op/zoqueTuXN4F1vfnmD5L95NHuCyUqNUxSPoHGz2
+si9WDSwdWkfTZnLsenpo9guXP+Vlj+0YcZIpKNYOI4sd4lR/Z4Ga3VcnY5CTHnIc39ksVC6o
+s5HNw8hGq5gC</SharedString>
+  <SharedString md5="Lc/D9QCV42XgIzgRG0t4HQ==">Q09NQkFUAENhbnRNb3ZlAEN1dHNjZW5lAEVuYWJsZWRDbGllbnRNb3ZlbWVudA==</SharedString>
+  <SharedString md5="M6Dpq1ghTUSVSDtDPRq/NQ==">Q29sbGlzaW9u</SharedString>
+  <SharedString md5="NdXpBL/RTDn/X00WyCzlCg==">RG91YmxlRG9vcg==</SharedString>
+  <SharedString md5="Nzz0CpcxxRqQjjxy4riIHQ==">U21hcnRCb25l</SharedString>
+  <SharedString md5="PDg+MlDgLCQSRcJGfuILfA==">TXVzaWM=</SharedString>
+  <SharedString md5="P0ETwws7GE6O8wsccCWRrw==">VFJVRV9CQVJSSUVS</SharedString>
+  <SharedString md5="QRg2RYJW9wDM7CvGQQmePA==">R2VuZXJhdG9y</SharedString>
+  <SharedString md5="Q7KUq153w4m52Tgkth/RSQ==">RW5hYmxlZENsaWVudE1vdmVtZW50</SharedString>
+  <SharedString md5="Y7yvTm63lLp0ZAp8hHET2w==">U0tJTg==</SharedString>
+  <SharedString md5="abIwyzcCXprZp1YFcFf8ww==">RG9vcg==</SharedString>
+  <SharedString md5="fjoBFEV5n7S6drgohs1Cnw==">U2lkZVRhc2tEb29y</SharedString>
+  <SharedString md5="gPqJkhjioTiwSW6GGSsXoQ==">Tk9NVUZGTEVS</SharedString>
+  <SharedString md5="iqGVEE7V6K94MMugr+4Esw==">UmFnZG9sbFVuYWZmZWN0ZWQ=</SharedString>
+  <SharedString md5="jhvOILCiDkddAzVaDZ6Drg==">RG9vckNvbGxpc2lvbgBXYWxs</SharedString>
+  <SharedString md5="lEMZgsPsgngJF+PNkq5a7g==">VG9nZ2xl</SharedString>
+  <SharedString md5="mb3/Y5vlby2F5VpjKyXS4w==">RkFO</SharedString>
+  <SharedString md5="m5qsmmDCUv1rwJu1nSncZg==">QUxBUk0=</SharedString>
+  <SharedString md5="pmFQxmBSg+4LKp2rAfvsdA==">RU1PVEU=</SharedString>
+  <SharedString md5="xyIiqot6eoybXgaorUtejQ==">QVJDQURFRkxJQ0tFUg==</SharedString>
+  <SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+  <SharedString md5="0/rr+BwebHFMOThoDxyWYQ==">AQAAABUAAAACAAAAKTgvAAUAAAAAAAADAAAAWFlWIAMAAAAAAAAEAAAAPz8/MAMAAAAAAAAF
+AAAAimFJUAMAAAAAAAAGAAAAf2lpEAUAAAAAAAAHAAAArJRsEAIAAAAAAAAIAAAALzAxgAMA
+AAAAAAAJAAAA3eTlEAYAAAAAAAAKAAAA6/3/MAUAAAAAAAALAAAAHqUGkAMAAAAAAAAMAAAA
+g3lpQAUAAAAAAAANAAAAAAAAFAMAAAAAAAAOAAAAIzIZUAUAAAAAAAAPAAAA/xhDJAMAAAAA
+AAAQAAAAAEwGYAUAAAAAAAARAAAAbIdEcAMAAAAAAAASAAAAzNLfAAYAAAAAAAATAAAAOi4g
+BAUAAAAAAAAUAAAA///+cAUAAAAAAAAVAAAA//PANAMAAAAAAAAWAAAAj5CHRAMAAAAAAAA=</SharedString>
+  <SharedString md5="2gwLmHBpjt4l6c/1Ie/1Ew==">QmFy</SharedString>
+  <SharedString md5="7WrBnpkR5QjmVJpYwb6EHw==">Q0hBUkFDVEVS</SharedString>
+  <SharedString md5="+qv2o0HSW+htH+ALwYQpiw==">Q1NHUEhTAAAAAEJMT0NL</SharedString>
+  <SharedString md5="+xZ8yndEdfKWQYNYWd2/FQ==">Rmlyc3RQZXJzb25WaXNpYmxl</SharedString>
+  <SharedString md5="/EYv6kX6WQpWqpMmKQWJ/Q==">QVNTRVQ=</SharedString>
+</SharedStrings>
+</roblox>

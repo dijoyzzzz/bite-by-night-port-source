@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+<Item class="Model" referent="RBX62A7664888BD454B9342D6570FCE5F1B">
+  <Properties>
+    <Content name="ExplorerIconContent">
+      <null></null>
+    </Content>
+    <token name="LevelOfDetail">0</token>
+    <CoordinateFrame name="ModelMeshCFrame">
+      <X>0</X>
+      <Y>0</Y>
+      <Z>0</Z>
+      <R00>1</R00>
+      <R01>0</R01>
+      <R02>0</R02>
+      <R10>0</R10>
+      <R11>1</R11>
+      <R12>0</R12>
+      <R20>0</R20>
+      <R21>0</R21>
+      <R22>1</R22>
+    </CoordinateFrame>
+    <SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <Vector3 name="ModelMeshSize">
+      <X>0</X>
+      <Y>0</Y>
+      <Z>0</Z>
+    </Vector3>
+    <token name="ModelStreamingMode">0</token>
+    <bool name="NeedsPivotMigration">false</bool>
+    <Ref name="PrimaryPart">null</Ref>
+    <float name="ScaleFactor">1</float>
+    <SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <SharedString name="SlimNormalizationData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <OptionalCoordinateFrame name="WorldPivotData">
+      <CFrame>
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CFrame>
+    </OptionalCoordinateFrame>
+    <BinaryString name="AttributesSerialize"></BinaryString>
+    <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+    <bool name="DefinesCapabilities">false</bool>
+    <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+    <string name="Name">Torso</string>
+    <BinaryString name="SerializedOverrides"></BinaryString>
+    <int64 name="SourceAssetId">-1</int64>
+    <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae40000579e</UniqueId>
+  </Properties>
+  <Item class="ParticleEmitter" referent="RBXB0324D31550B4EFEB55694CABC68CE55">
+    <Properties>
+      <Vector3 name="Acceleration">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <NumberSequence name="AlphaErosion">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="BaseWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Brightness">50</float>
+      <ColorSequence name="Color">0 1 0.388235 0.2 0 0.268166 1 0.380175 0.195848 0 1 1 0 0 0 </ColorSequence>
+      <Content name="DetailContent">
+        <uri>rbxassetid://122825750317644</uri>
+      </Content>
+      <bool name="DetailEnabled">false</bool>
+      <NumberRange name="DetailRotSpeed">0 0 </NumberRange>
+      <NumberRange name="DetailRotation">0 0 </NumberRange>
+      <NumberSequence name="DetailScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="DetailSquash">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Drag">8.93565178</float>
+      <token name="EmissionDirection">1</token>
+      <bool name="Enabled">true</bool>
+      <bool name="FlipbookBlendFrames">true</bool>
+      <NumberRange name="FlipbookFramerate">1.78713 1.78713 </NumberRange>
+      <string name="FlipbookIncompatible">Particle texture must be 1024 by 1024 to use flipbooks.</string>
+      <token name="FlipbookLayout">2</token>
+      <token name="FlipbookMode">1</token>
+      <int name="FlipbookSizeX">1</int>
+      <int name="FlipbookSizeY">1</int>
+      <bool name="FlipbookStartRandom">false</bool>
+      <NumberRange name="Lifetime">0.279778 0.559556 </NumberRange>
+      <float name="LightEmission">0</float>
+      <float name="LightInfluence">0</float>
+      <bool name="LockedToPart">true</bool>
+      <token name="Orientation">0</token>
+      <float name="Rate">8.93560886</float>
+      <NumberRange name="RotSpeed">0 0 </NumberRange>
+      <NumberRange name="Rotation">0 0 </NumberRange>
+      <token name="Shape">0</token>
+      <token name="ShapeInOut">0</token>
+      <float name="ShapePartial">1</float>
+      <token name="ShapeStyle">0</token>
+      <NumberSequence name="Size">0 0.100936 0 1 0.605614 0 </NumberSequence>
+      <NumberRange name="Speed">0.577232 1.7317 </NumberRange>
+      <Vector2 name="SpreadAngle">
+        <X>0</X>
+        <Y>0</Y>
+      </Vector2>
+      <NumberSequence name="Squash">0 0 0 1 0.375 0 </NumberSequence>
+      <Content name="TextureContent">
+        <uri>rbxassetid://18369727963</uri>
+      </Content>
+      <float name="TimeScale">1</float>
+      <NumberSequence name="Transparency">0 1 0 0.0421639 0.275 0 0.15354 0 0 0.511535 0 0 0.724741 0.3 0 0.865553 0.8875 0 1 1 0 </NumberSequence>
+      <float name="VelocityInheritance">0</float>
+      <Content name="WarpContent">
+        <uri>rbxassetid://109051681185542</uri>
+      </Content>
+      <bool name="WarpEnabled">false</bool>
+      <NumberRange name="WarpRotSpeed">0 0 </NumberRange>
+      <NumberRange name="WarpRotation">0 0 </NumberRange>
+      <NumberSequence name="WarpScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="WarpSquash">0 0 0 1 0 0 </NumberSequence>
+      <bool name="WindAffectsDrag">false</bool>
+      <float name="ZOffset">0</float>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Realistic Fire Kit</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae40000579f</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ParticleEmitter" referent="RBX174740A3E8F34ECAA3CC0A0E51CBDFEB">
+    <Properties>
+      <Vector3 name="Acceleration">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <NumberSequence name="AlphaErosion">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="BaseWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Brightness">25</float>
+      <ColorSequence name="Color">0 1 0.388235 0.2 0 0.268166 1 0.380175 0.195848 0 1 1 0 0 0 </ColorSequence>
+      <Content name="DetailContent">
+        <uri>rbxassetid://122825750317644</uri>
+      </Content>
+      <bool name="DetailEnabled">false</bool>
+      <NumberRange name="DetailRotSpeed">0 0 </NumberRange>
+      <NumberRange name="DetailRotation">0 0 </NumberRange>
+      <NumberSequence name="DetailScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="DetailSquash">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Drag">4.46782589</float>
+      <token name="EmissionDirection">1</token>
+      <bool name="Enabled">true</bool>
+      <bool name="FlipbookBlendFrames">true</bool>
+      <NumberRange name="FlipbookFramerate">0.893565 0.893565 </NumberRange>
+      <string name="FlipbookIncompatible">Particle texture must be 1024 by 1024 to use flipbooks.</string>
+      <token name="FlipbookLayout">2</token>
+      <token name="FlipbookMode">1</token>
+      <int name="FlipbookSizeX">1</int>
+      <int name="FlipbookSizeY">1</int>
+      <bool name="FlipbookStartRandom">false</bool>
+      <NumberRange name="Lifetime">0.559556 1.11911 </NumberRange>
+      <float name="LightEmission">0</float>
+      <float name="LightInfluence">0</float>
+      <bool name="LockedToPart">true</bool>
+      <token name="Orientation">1</token>
+      <float name="Rate">4.43291426</float>
+      <NumberRange name="RotSpeed">0 0 </NumberRange>
+      <NumberRange name="Rotation">-180 180 </NumberRange>
+      <token name="Shape">0</token>
+      <token name="ShapeInOut">0</token>
+      <float name="ShapePartial">1</float>
+      <token name="ShapeStyle">0</token>
+      <NumberSequence name="Size">0 0.285781 0 1 1.71469 0 </NumberSequence>
+      <NumberRange name="Speed">0.817166 2.4515 </NumberRange>
+      <Vector2 name="SpreadAngle">
+        <X>0</X>
+        <Y>0</Y>
+      </Vector2>
+      <NumberSequence name="Squash">0 0 0 1 0 0 </NumberSequence>
+      <Content name="TextureContent">
+        <uri>rbxassetid://16850826487</uri>
+      </Content>
+      <float name="TimeScale">1</float>
+      <NumberSequence name="Transparency">0 1 0 0.0421639 0.275 0 0.15354 0 0 0.511535 0 0 0.724741 0.3 0 0.865553 0.8875 0 1 1 0 </NumberSequence>
+      <float name="VelocityInheritance">0</float>
+      <Content name="WarpContent">
+        <uri>rbxassetid://109051681185542</uri>
+      </Content>
+      <bool name="WarpEnabled">false</bool>
+      <NumberRange name="WarpRotSpeed">0 0 </NumberRange>
+      <NumberRange name="WarpRotation">0 0 </NumberRange>
+      <NumberSequence name="WarpScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="WarpSquash">0 0 0 1 0 0 </NumberSequence>
+      <bool name="WindAffectsDrag">false</bool>
+      <float name="ZOffset">-1.10000002</float>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Fire28</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae4000057a0</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ParticleEmitter" referent="RBXDDAD70ADA98643FDBBCD4452F25E937D">
+    <Properties>
+      <Vector3 name="Acceleration">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <NumberSequence name="AlphaErosion">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="BaseWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Brightness">50</float>
+      <ColorSequence name="Color">0 1 0.388235 0.2 0 0.268166 1 0.380175 0.195848 0 1 1 0 0 0 </ColorSequence>
+      <Content name="DetailContent">
+        <uri>rbxassetid://122825750317644</uri>
+      </Content>
+      <bool name="DetailEnabled">false</bool>
+      <NumberRange name="DetailRotSpeed">0 0 </NumberRange>
+      <NumberRange name="DetailRotation">0 0 </NumberRange>
+      <NumberSequence name="DetailScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="DetailSquash">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Drag">8.93565178</float>
+      <token name="EmissionDirection">1</token>
+      <bool name="Enabled">true</bool>
+      <bool name="FlipbookBlendFrames">true</bool>
+      <NumberRange name="FlipbookFramerate">1.78713 1.78713 </NumberRange>
+      <string name="FlipbookIncompatible">Particle texture must be 1024 by 1024 to use flipbooks.</string>
+      <token name="FlipbookLayout">2</token>
+      <token name="FlipbookMode">1</token>
+      <int name="FlipbookSizeX">1</int>
+      <int name="FlipbookSizeY">1</int>
+      <bool name="FlipbookStartRandom">false</bool>
+      <NumberRange name="Lifetime">0.279778 0.559556 </NumberRange>
+      <float name="LightEmission">0</float>
+      <float name="LightInfluence">0</float>
+      <bool name="LockedToPart">true</bool>
+      <token name="Orientation">0</token>
+      <float name="Rate">8.93560886</float>
+      <NumberRange name="RotSpeed">0 0 </NumberRange>
+      <NumberRange name="Rotation">0 0 </NumberRange>
+      <token name="Shape">0</token>
+      <token name="ShapeInOut">0</token>
+      <float name="ShapePartial">1</float>
+      <token name="ShapeStyle">0</token>
+      <NumberSequence name="Size">0 0.100936 0 1 0.605614 0 </NumberSequence>
+      <NumberRange name="Speed">0.577232 1.7317 </NumberRange>
+      <Vector2 name="SpreadAngle">
+        <X>0</X>
+        <Y>0</Y>
+      </Vector2>
+      <NumberSequence name="Squash">0 0 0 1 0.375 0 </NumberSequence>
+      <Content name="TextureContent">
+        <uri>rbxassetid://122954463046434</uri>
+      </Content>
+      <float name="TimeScale">1</float>
+      <NumberSequence name="Transparency">0 1 0 0.0421639 0.275 0 0.15354 0 0 0.511535 0 0 0.724741 0.3 0 0.865553 0.8875 0 1 1 0 </NumberSequence>
+      <float name="VelocityInheritance">0</float>
+      <Content name="WarpContent">
+        <uri>rbxassetid://109051681185542</uri>
+      </Content>
+      <bool name="WarpEnabled">false</bool>
+      <NumberRange name="WarpRotSpeed">0 0 </NumberRange>
+      <NumberRange name="WarpRotation">0 0 </NumberRange>
+      <NumberSequence name="WarpScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="WarpSquash">0 0 0 1 0 0 </NumberSequence>
+      <bool name="WindAffectsDrag">false</bool>
+      <float name="ZOffset">0</float>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Fire125</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae4000057a1</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="ParticleEmitter" referent="RBX736BF825392B4EC289AC99617552B4D5">
+    <Properties>
+      <Vector3 name="Acceleration">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <NumberSequence name="AlphaErosion">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="BaseWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Brightness">50</float>
+      <ColorSequence name="Color">0 1 0.388235 0.2 0 0.268166 1 0.380175 0.195848 0 1 1 0 0 0 </ColorSequence>
+      <Content name="DetailContent">
+        <uri>rbxassetid://122825750317644</uri>
+      </Content>
+      <bool name="DetailEnabled">false</bool>
+      <NumberRange name="DetailRotSpeed">0 0 </NumberRange>
+      <NumberRange name="DetailRotation">0 0 </NumberRange>
+      <NumberSequence name="DetailScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="DetailSquash">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="DetailWarpStrength">0 1 0 1 1 0 </NumberSequence>
+      <float name="Drag">4.46782589</float>
+      <token name="EmissionDirection">1</token>
+      <bool name="Enabled">true</bool>
+      <bool name="FlipbookBlendFrames">true</bool>
+      <NumberRange name="FlipbookFramerate">0.893565 0.893565 </NumberRange>
+      <string name="FlipbookIncompatible">Particle texture must be 1024 by 1024 to use flipbooks.</string>
+      <token name="FlipbookLayout">2</token>
+      <token name="FlipbookMode">1</token>
+      <int name="FlipbookSizeX">1</int>
+      <int name="FlipbookSizeY">1</int>
+      <bool name="FlipbookStartRandom">false</bool>
+      <NumberRange name="Lifetime">0.559556 1.11911 </NumberRange>
+      <float name="LightEmission">0</float>
+      <float name="LightInfluence">0</float>
+      <bool name="LockedToPart">true</bool>
+      <token name="Orientation">0</token>
+      <float name="Rate">7.38819027</float>
+      <NumberRange name="RotSpeed">0 0 </NumberRange>
+      <NumberRange name="Rotation">0 0 </NumberRange>
+      <token name="Shape">0</token>
+      <token name="ShapeInOut">0</token>
+      <float name="ShapePartial">1</float>
+      <token name="ShapeStyle">0</token>
+      <NumberSequence name="Size">0 0.531641 0 1 3.18985 0 </NumberSequence>
+      <NumberRange name="Speed">1.52018 4.56054 </NumberRange>
+      <Vector2 name="SpreadAngle">
+        <X>0</X>
+        <Y>0</Y>
+      </Vector2>
+      <NumberSequence name="Squash">0 0 0 1 0.375 0 </NumberSequence>
+      <Content name="TextureContent">
+        <uri>rbxassetid://16846802222</uri>
+      </Content>
+      <float name="TimeScale">1</float>
+      <NumberSequence name="Transparency">0 1 0 0.0421639 0.275 0 0.15354 0 0 0.511535 0 0 0.724741 0.3 0 0.865553 0.8875 0 1 1 0 </NumberSequence>
+      <float name="VelocityInheritance">0</float>
+      <Content name="WarpContent">
+        <uri>rbxassetid://109051681185542</uri>
+      </Content>
+      <bool name="WarpEnabled">false</bool>
+      <NumberRange name="WarpRotSpeed">0 0 </NumberRange>
+      <NumberRange name="WarpRotation">0 0 </NumberRange>
+      <NumberSequence name="WarpScrollSpeedX">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpScrollSpeedY">0 0 0 1 0 0 </NumberSequence>
+      <NumberSequence name="WarpSize">0 1 0 1 1 0 </NumberSequence>
+      <NumberSequence name="WarpSquash">0 0 0 1 0 0 </NumberSequence>
+      <bool name="WindAffectsDrag">false</bool>
+      <float name="ZOffset">-1</float>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Fire14</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae4000057a2</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="Attachment" referent="RBXD3046815BD7E417E83C2ACF489823E56">
+    <Properties>
+      <CoordinateFrame name="CFrame">
+        <X>2.34720898</X>
+        <Y>-1.15391445</Y>
+        <Z>-1.61213303</Z>
+        <R00>-0.709068656</R00>
+        <R01>-0.540922165</R01>
+        <R02>0.452354938</R02>
+        <R10>-0.551916242</R10>
+        <R11>0.0264696553</R11>
+        <R12>-0.833479404</R12>
+        <R20>0.438873768</R20>
+        <R21>-0.840656102</R21>
+        <R22>-0.317312539</R22>
+      </CoordinateFrame>
+      <bool name="Visible">false</bool>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Attachment</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae4000057a3</UniqueId>
+    </Properties>
+    <Item class="SpotLight" referent="RBX8A0A9E423D4249478552442F86038E4F">
+      <Properties>
+        <float name="Angle">90</float>
+        <token name="Face">5</token>
+        <float name="Range">5</float>
+        <float name="Brightness">1</float>
+        <Color3 name="Color">
+          <R>1</R>
+          <G>0.623529434</G>
+          <B>0.403921604</B>
+        </Color3>
+        <bool name="Enabled">true</bool>
+        <bool name="Shadows">true</bool>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">SpotLight</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae4000057a4</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="Attachment" referent="RBXDB3D81B68212431DBE0F60CABCF962F4">
+    <Properties>
+      <CoordinateFrame name="CFrame">
+        <X>-0.908875465</X>
+        <Y>4.09651852</Y>
+        <Z>-1.61090946</Z>
+        <R00>0.933847189</R00>
+        <R01>-1.32322311e-05</R01>
+        <R02>-0.357672274</R02>
+        <R10>0.339990407</R10>
+        <R11>-0.310495734</R11>
+        <R12>0.887693107</R12>
+        <R20>-0.111067459</R20>
+        <R21>-0.950574815</R21>
+        <R22>-0.289951056</R22>
+      </CoordinateFrame>
+      <bool name="Visible">false</bool>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Attachment</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae4000057a5</UniqueId>
+    </Properties>
+    <Item class="SpotLight" referent="RBX16A0778D8CC24571AB1BBFC6DACBF4B2">
+      <Properties>
+        <float name="Angle">90</float>
+        <token name="Face">5</token>
+        <float name="Range">5</float>
+        <float name="Brightness">12</float>
+        <Color3 name="Color">
+          <R>1</R>
+          <G>0.623529434</G>
+          <B>0.403921604</B>
+        </Color3>
+        <bool name="Enabled">true</bool>
+        <bool name="Shadows">true</bool>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">SpotLight</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae4000057a6</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+</Item>
+<SharedStrings>
+  <SharedString md5="C56EemIzlPkOoBaA69+l2A==">V2FsbA==</SharedString>
+  <SharedString md5="EB3l0QdgDqkxHtwNqOQCbQ==">Q09NQkFUAEVuYWJsZWRDbGllbnRNb3ZlbWVudABTbG93U3RvcA==</SharedString>
+  <SharedString md5="E6EQfuJYek5+EkfnrykJnA==">Rmlyc3RQZXJzb25WaXNpYmxlAEludmlz</SharedString>
+  <SharedString md5="GY4QruwUgK0+vtXdUQBikw==">VFJBUA==</SharedString>
+  <SharedString md5="IPVWnf7WYG/fNUCV5NnTVQ==">Tm9GYWNl</SharedString>
+  <SharedString md5="I5pVKsBVNUzHFUvhvdu+0A==">Um9vZg==</SharedString>
+  <SharedString md5="I7PLuRwQ9o5EBmtkdLAbnw==">UmJ4RGVmYXVsdFZvaWNlRW1pdHRlcg==</SharedString>
+  <SharedString md5="KphNwuFLTQqCXaKJbyF/PQ==">Q1NHUEhTCAAAAAIAKLUv/WCcBH0QAMQQCwAAAG+yDhgAWQEAACw0BQAA6sn/wQBC+L7gcwjC
+G8X/QT7YcwhCUG63KAq8Z7XPs1Rbd92iuLotLSi8blHuu21poXLbVZRu+SyFxV0X5XdbLQCy
+vgAAgLcAwzxAYI85pNi/PtqudxJAlg6JuM5/9mwIQYTLf8GPNdDYOpNOrcxzCEFoYwrXv2DP
+PEAI8bNdQIsvVgtAHGWtH3KIFNA4dwhBI9aExdRziEGFinELQPOQ70BZO4D52T5w+otAACDN
+uh8p/p9BISn4voerzMSto1qqzEHr0X+F/59mY62KdRV+oi2xzMKtzEH9CN+OGdGwETs48xAA
+raA58007APBBO0QR4zwAAJC3YhaRQYC+qKEOYUlS2GM3sFIgYpM2QWiGCEyFaTPnvoPjTuDS
++AD/WHJJuvlSNFAdaBYUmx2Pkrod3gcpcWb7ZGI6zjFnAYxf6NActkb1SkgWtoUJnODqK1/K
+Kci+OmjOTY/0UMC3Or11btqG/hv32iKM8+ab9Y8dFgYLG8K7rbhaScxFjgb2OUnhD8NW676W
+yZo18jXhkbYIV8xrhJ/oTfxM7GjY3n4op/zoqueTuXN4F1vfnmD5L95NHuCyUqNUxSPoHGz2
+si9WDSwdWkfTZnLsenpo9guXP+Vlj+0YcZIpKNYOI4sd4lR/Z4Ga3VcnY5CTHnIc39ksVC6o
+s5HNw8hGq5gC</SharedString>
+  <SharedString md5="Lc/D9QCV42XgIzgRG0t4HQ==">Q09NQkFUAENhbnRNb3ZlAEN1dHNjZW5lAEVuYWJsZWRDbGllbnRNb3ZlbWVudA==</SharedString>
+  <SharedString md5="M6Dpq1ghTUSVSDtDPRq/NQ==">Q29sbGlzaW9u</SharedString>
+  <SharedString md5="NdXpBL/RTDn/X00WyCzlCg==">RG91YmxlRG9vcg==</SharedString>
+  <SharedString md5="Nzz0CpcxxRqQjjxy4riIHQ==">U21hcnRCb25l</SharedString>
+  <SharedString md5="PDg+MlDgLCQSRcJGfuILfA==">TXVzaWM=</SharedString>
+  <SharedString md5="P0ETwws7GE6O8wsccCWRrw==">VFJVRV9CQVJSSUVS</SharedString>
+  <SharedString md5="QRg2RYJW9wDM7CvGQQmePA==">R2VuZXJhdG9y</SharedString>
+  <SharedString md5="Q7KUq153w4m52Tgkth/RSQ==">RW5hYmxlZENsaWVudE1vdmVtZW50</SharedString>
+  <SharedString md5="Y7yvTm63lLp0ZAp8hHET2w==">U0tJTg==</SharedString>
+  <SharedString md5="abIwyzcCXprZp1YFcFf8ww==">RG9vcg==</SharedString>
+  <SharedString md5="fjoBFEV5n7S6drgohs1Cnw==">U2lkZVRhc2tEb29y</SharedString>
+  <SharedString md5="gPqJkhjioTiwSW6GGSsXoQ==">Tk9NVUZGTEVS</SharedString>
+  <SharedString md5="iqGVEE7V6K94MMugr+4Esw==">UmFnZG9sbFVuYWZmZWN0ZWQ=</SharedString>
+  <SharedString md5="jhvOILCiDkddAzVaDZ6Drg==">RG9vckNvbGxpc2lvbgBXYWxs</SharedString>
+  <SharedString md5="lEMZgsPsgngJF+PNkq5a7g==">VG9nZ2xl</SharedString>
+  <SharedString md5="mb3/Y5vlby2F5VpjKyXS4w==">RkFO</SharedString>
+  <SharedString md5="m5qsmmDCUv1rwJu1nSncZg==">QUxBUk0=</SharedString>
+  <SharedString md5="pmFQxmBSg+4LKp2rAfvsdA==">RU1PVEU=</SharedString>
+  <SharedString md5="xyIiqot6eoybXgaorUtejQ==">QVJDQURFRkxJQ0tFUg==</SharedString>
+  <SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+  <SharedString md5="0/rr+BwebHFMOThoDxyWYQ==">AQAAABUAAAACAAAAKTgvAAUAAAAAAAADAAAAWFlWIAMAAAAAAAAEAAAAPz8/MAMAAAAAAAAF
+AAAAimFJUAMAAAAAAAAGAAAAf2lpEAUAAAAAAAAHAAAArJRsEAIAAAAAAAAIAAAALzAxgAMA
+AAAAAAAJAAAA3eTlEAYAAAAAAAAKAAAA6/3/MAUAAAAAAAALAAAAHqUGkAMAAAAAAAAMAAAA
+g3lpQAUAAAAAAAANAAAAAAAAFAMAAAAAAAAOAAAAIzIZUAUAAAAAAAAPAAAA/xhDJAMAAAAA
+AAAQAAAAAEwGYAUAAAAAAAARAAAAbIdEcAMAAAAAAAASAAAAzNLfAAYAAAAAAAATAAAAOi4g
+BAUAAAAAAAAUAAAA///+cAUAAAAAAAAVAAAA//PANAMAAAAAAAAWAAAAj5CHRAMAAAAAAAA=</SharedString>
+  <SharedString md5="2gwLmHBpjt4l6c/1Ie/1Ew==">QmFy</SharedString>
+  <SharedString md5="7WrBnpkR5QjmVJpYwb6EHw==">Q0hBUkFDVEVS</SharedString>
+  <SharedString md5="+qv2o0HSW+htH+ALwYQpiw==">Q1NHUEhTAAAAAEJMT0NL</SharedString>
+  <SharedString md5="+xZ8yndEdfKWQYNYWd2/FQ==">Rmlyc3RQZXJzb25WaXNpYmxl</SharedString>
+  <SharedString md5="/EYv6kX6WQpWqpMmKQWJ/Q==">QVNTRVQ=</SharedString>
+</SharedStrings>
+</roblox>

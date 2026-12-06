@@ -1,0 +1,4395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+<Item class="Model" referent="RBX463C438CF17A415BB6B72265E795F7CE">
+  <Properties>
+    <Content name="ExplorerIconContent">
+      <null></null>
+    </Content>
+    <token name="LevelOfDetail">0</token>
+    <CoordinateFrame name="ModelMeshCFrame">
+      <X>0</X>
+      <Y>0</Y>
+      <Z>0</Z>
+      <R00>1</R00>
+      <R01>0</R01>
+      <R02>0</R02>
+      <R10>0</R10>
+      <R11>1</R11>
+      <R12>0</R12>
+      <R20>0</R20>
+      <R21>0</R21>
+      <R22>1</R22>
+    </CoordinateFrame>
+    <SharedString name="ModelMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <Vector3 name="ModelMeshSize">
+      <X>0</X>
+      <Y>0</Y>
+      <Z>0</Z>
+    </Vector3>
+    <token name="ModelStreamingMode">0</token>
+    <bool name="NeedsPivotMigration">false</bool>
+    <Ref name="PrimaryPart">null</Ref>
+    <float name="ScaleFactor">2.41145658</float>
+    <SharedString name="SlimHash">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <SharedString name="SlimNormalizationData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <OptionalCoordinateFrame name="WorldPivotData">
+      <CFrame>
+        <X>419.748993</X>
+        <Y>60.3656845</Y>
+        <Z>108.748497</Z>
+        <R00>0</R00>
+        <R01>0</R01>
+        <R02>-1</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>1</R20>
+        <R21>0</R21>
+        <R22>0</R22>
+      </CFrame>
+    </OptionalCoordinateFrame>
+    <BinaryString name="AttributesSerialize"></BinaryString>
+    <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+    <bool name="DefinesCapabilities">false</bool>
+    <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+    <string name="Name">TV</string>
+    <BinaryString name="SerializedOverrides"></BinaryString>
+    <int64 name="SourceAssetId">-1</int64>
+    <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+    <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000f9b</UniqueId>
+  </Properties>
+  <Item class="Script" referent="RBX025C252FF6A94EB184555B6F186B80EA">
+    <Properties>
+      <ProtectedString name="Source"><![CDATA[-- // Tung tung tung sahur
+-- // Hi
+
+local Players = game:GetService('Players');
+local playerList = script.Parent.Screen.Board.PlayerList.ScrollingFrame
+
+Players.PlayerAdded:Connect(function()
+	for _, frame in playerList:GetChildren() do
+		if frame:IsA("Frame") then
+			frame:Destroy()
+		end
+	end
+	for _, plr:Player in Players:GetChildren() do
+		local playerIcon = script.Player:Clone()
+		if plr.DisplayName ~= plr.Name then
+			playerIcon.NameText.Text = plr.DisplayName .. ` <font color="rgb(120,120,120)"><font size="11">@{plr.Name}</font></font>`
+		else
+			playerIcon.NameText.Text = `@{plr.Name}`
+		end
+		playerIcon.Parent = playerList
+	end
+end)]]></ProtectedString>
+      <bool name="Disabled">false</bool>
+      <Content name="LinkedSource">
+        <null></null>
+      </Content>
+      <token name="RunContext">0</token>
+      <string name="ScriptGuid">{10C121E8-C443-4C4C-91DF-0A244A0D78C3}</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">List</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000f9c</UniqueId>
+    </Properties>
+    <Item class="Frame" referent="RBXBC83925DCE9C446497307A3A08781883">
+      <Properties>
+        <token name="Style">0</token>
+        <bool name="Active">false</bool>
+        <Vector2 name="AnchorPoint">
+          <X>0</X>
+          <Y>0</Y>
+        </Vector2>
+        <token name="AutomaticSize">0</token>
+        <Color3 name="BackgroundColor3">
+          <R>0.211764723</R>
+          <G>0.211764723</G>
+          <B>0.211764723</B>
+        </Color3>
+        <float name="BackgroundTransparency">0.449999988</float>
+        <Color3 name="BorderColor3">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <token name="BorderMode">0</token>
+        <int name="BorderSizePixel">0</int>
+        <bool name="ClipsDescendants">false</bool>
+        <bool name="Draggable">false</bool>
+        <bool name="Interactable">true</bool>
+        <int name="LayoutOrder">-5</int>
+        <Ref name="NextSelectionDown">null</Ref>
+        <Ref name="NextSelectionLeft">null</Ref>
+        <Ref name="NextSelectionRight">null</Ref>
+        <Ref name="NextSelectionUp">null</Ref>
+        <UDim2 name="Position">
+          <XS>0.407765061</XS>
+          <XO>0</XO>
+          <YS>0.112955466</YS>
+          <YO>0</YO>
+        </UDim2>
+        <float name="Rotation">0</float>
+        <bool name="Selectable">false</bool>
+        <Ref name="SelectionImageObject">null</Ref>
+        <int name="SelectionOrder">0</int>
+        <token name="Sink">0</token>
+        <UDim2 name="Size">
+          <XS>1</XS>
+          <XO>0</XO>
+          <YS>0.266233504</YS>
+          <YO>0</YO>
+        </UDim2>
+        <token name="SizeConstraint">0</token>
+        <bool name="Visible">true</bool>
+        <int name="ZIndex">1</int>
+        <bool name="AutoLocalize">true</bool>
+        <Ref name="RootLocalizationTable">null</Ref>
+        <token name="SelectionBehaviorDown">0</token>
+        <token name="SelectionBehaviorLeft">0</token>
+        <token name="SelectionBehaviorRight">0</token>
+        <token name="SelectionBehaviorUp">0</token>
+        <bool name="SelectionGroup">false</bool>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Player</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000f9d</UniqueId>
+      </Properties>
+      <Item class="ImageLabel" referent="RBX16ED36543ADF4388B50F119872BA47F5">
+        <Properties>
+          <Color3 name="ImageColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <Content name="ImageContent">
+            <uri>rbxassetid://6150493168</uri>
+          </Content>
+          <Vector2 name="ImageRectOffset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <Vector2 name="ImageRectSize">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <float name="ImageTransparency">0.959999979</float>
+          <token name="ResampleMode">0</token>
+          <token name="ScaleType">1</token>
+          <Rect2D name="SliceCenter">
+            <min>
+              <X>100</X>
+              <Y>100</Y>
+            </min>
+            <max>
+              <X>100</X>
+              <Y>100</Y>
+            </max>
+          </Rect2D>
+          <float name="SliceScale">0.400000006</float>
+          <UDim2 name="TileSize">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>0.639215708</R>
+            <G>0.635294139</G>
+            <B>0.647058845</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0.105882354</R>
+            <G>0.164705887</G>
+            <B>0.20784314</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">-10</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Shadow</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000f9e</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="ImageLabel" referent="RBXAE6DD3BC8F1F4265858EC322340C0190">
+        <Properties>
+          <Color3 name="ImageColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <Content name="ImageContent">
+            <uri>rbxassetid://1180721582</uri>
+          </Content>
+          <Vector2 name="ImageRectOffset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <Vector2 name="ImageRectSize">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <float name="ImageTransparency">0.519999981</float>
+          <token name="ResampleMode">1</token>
+          <token name="ScaleType">0</token>
+          <Rect2D name="SliceCenter">
+            <min>
+              <X>0</X>
+              <Y>0</Y>
+            </min>
+            <max>
+              <X>0</X>
+              <Y>0</Y>
+            </max>
+          </Rect2D>
+          <float name="SliceScale">1</float>
+          <UDim2 name="TileSize">
+            <XS>0</XS>
+            <XO>350</XO>
+            <YS>0</YS>
+            <YO>350</YO>
+          </UDim2>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">-7</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Vignette</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000f9f</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="CanvasGroup" referent="RBXC07523C8171E49A483DB8C83897BD90E">
+        <Properties>
+          <Color3 name="GroupColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="GroupTransparency">0</float>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>0.639215708</R>
+            <G>0.635294139</G>
+            <B>0.647058845</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0.105882354</R>
+            <G>0.164705887</G>
+            <B>0.20784314</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">1</int>
+          <bool name="ClipsDescendants">true</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">-1</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Container</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa0</UniqueId>
+        </Properties>
+        <Item class="ImageLabel" referent="RBXDADF44C232374C1A999B95576DB31BDC">
+          <Properties>
+            <Color3 name="ImageColor3">
+              <R>0.0156862754</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <Content name="ImageContent">
+              <uri>rbxassetid://1383591885</uri>
+            </Content>
+            <Vector2 name="ImageRectOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <Vector2 name="ImageRectSize">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="ImageTransparency">0.709999979</float>
+            <token name="ResampleMode">0</token>
+            <token name="ScaleType">4</token>
+            <Rect2D name="SliceCenter">
+              <min>
+                <X>0</X>
+                <Y>0</Y>
+              </min>
+              <max>
+                <X>0</X>
+                <Y>0</Y>
+              </max>
+            </Rect2D>
+            <float name="SliceScale">1</float>
+            <UDim2 name="TileSize">
+              <XS>0</XS>
+              <XO>350</XO>
+              <YS>0</YS>
+              <YO>350</YO>
+            </UDim2>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.300989091</XS>
+              <XO>0</XO>
+              <YS>0.78824079</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.999098778</XS>
+              <XO>0</XO>
+              <YS>2.56351852</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">-5</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Blood</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa1</UniqueId>
+          </Properties>
+        </Item>
+        <Item class="Frame" referent="RBX6135D83470514A11ADEFC9ADEB803C5C">
+          <Properties>
+            <token name="Style">0</token>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <float name="BackgroundTransparency">0.100000001</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0.5</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>1</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Selected</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa2</UniqueId>
+          </Properties>
+          <Item class="UIGradient" referent="RBXBD5EE01D331D4209A52FAF069B58A832">
+            <Properties>
+              <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+              <bool name="Enabled">true</bool>
+              <Vector2 name="Offset">
+                <X>0</X>
+                <Y>0</Y>
+              </Vector2>
+              <float name="Rotation">0</float>
+              <float name="Scale">1</float>
+              <token name="TileMode">0</token>
+              <NumberSequence name="Transparency">0 1 0 0.644501 1 0 0.955243 1 0 0.992327 0.905882 0 1 0 0 </NumberSequence>
+              <token name="Type">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIGradient</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa3</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="ImageLabel" referent="RBX5DB1589E0DF440A988E3B0DA6B74857B">
+          <Properties>
+            <Color3 name="ImageColor3">
+              <R>0.0156862754</R>
+              <G>0.00392156886</G>
+              <B>0.00392156886</B>
+            </Color3>
+            <Content name="ImageContent">
+              <uri>rbxassetid://2787218577</uri>
+            </Content>
+            <Vector2 name="ImageRectOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <Vector2 name="ImageRectSize">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="ImageTransparency">0.0500000007</float>
+            <token name="ResampleMode">0</token>
+            <token name="ScaleType">3</token>
+            <Rect2D name="SliceCenter">
+              <min>
+                <X>0</X>
+                <Y>0</Y>
+              </min>
+              <max>
+                <X>0</X>
+                <Y>0</Y>
+              </max>
+            </Rect2D>
+            <float name="SliceScale">1</float>
+            <UDim2 name="TileSize">
+              <XS>0</XS>
+              <XO>350</XO>
+              <YS>0</YS>
+              <YO>350</YO>
+            </UDim2>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.91280067</XS>
+              <XO>0</XO>
+              <YS>0.588585854</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.55600971</XS>
+              <XO>0</XO>
+              <YS>3.46053362</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">-3</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Color</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa4</UniqueId>
+          </Properties>
+          <Item class="UIGradient" referent="RBX97136AFF49784876A88ED7828D2B0C52">
+            <Properties>
+              <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+              <bool name="Enabled">true</bool>
+              <Vector2 name="Offset">
+                <X>0</X>
+                <Y>0</Y>
+              </Vector2>
+              <float name="Rotation">0</float>
+              <float name="Scale">1</float>
+              <token name="TileMode">0</token>
+              <NumberSequence name="Transparency">0 0 0 0.741688 1 0 1 1 0 </NumberSequence>
+              <token name="Type">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIGradient</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa5</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item class="TextLabel" referent="RBXC2627804C1A9417CAF00226810E6F377">
+        <Properties>
+          <Font name="FontFace">
+            <Family>
+              <url>rbxasset://fonts/families/SourceSansPro.json</url>
+            </Family>
+            <Weight>600</Weight>
+            <Style>Normal</Style>
+          </Font>
+          <float name="LineHeight">1</float>
+          <string name="LocalizationMatchIdentifier"></string>
+          <string name="LocalizationMatchedSourceText"></string>
+          <int name="MaxVisibleGraphemes">-1</int>
+          <string name="OpenTypeFeatures"></string>
+          <bool name="RichText">true</bool>
+          <string name="Text">Cody &lt;font color="rgb(120,120,120)"&gt;&lt;font size="11"&gt;@ThatPopplio&lt;/font&gt;&lt;/font&gt; </string>
+          <Color3 name="TextColor3">
+            <R>0.82745105</R>
+            <G>0.819607913</G>
+            <B>0.807843208</B>
+          </Color3>
+          <token name="TextDirection">0</token>
+          <bool name="TextScaled">true</bool>
+          <float name="TextSize">14</float>
+          <Color3 name="TextStrokeColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <float name="TextStrokeTransparency">1</float>
+          <float name="TextTransparency">0.340000004</float>
+          <token name="TextTruncate">0</token>
+          <bool name="TextWrapped">true</bool>
+          <token name="TextXAlignment">0</token>
+          <token name="TextYAlignment">1</token>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.0531568229</XS>
+            <XO>0</XO>
+            <YS>0.500000477</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>0.699999988</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">2</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">NameText</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa6</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="TextLabel" referent="RBXF03AAD62E1B14BCF8434DB9AE750B617">
+        <Properties>
+          <Font name="FontFace">
+            <Family>
+              <url>rbxasset://fonts/families/SourceSansPro.json</url>
+            </Family>
+            <Weight>600</Weight>
+            <Style>Normal</Style>
+          </Font>
+          <float name="LineHeight">1</float>
+          <string name="LocalizationMatchIdentifier"></string>
+          <string name="LocalizationMatchedSourceText"></string>
+          <int name="MaxVisibleGraphemes">-1</int>
+          <string name="OpenTypeFeatures"></string>
+          <bool name="RichText">true</bool>
+          <string name="Text">5</string>
+          <Color3 name="TextColor3">
+            <R>0.82745105</R>
+            <G>0.819607913</G>
+            <B>0.807843208</B>
+          </Color3>
+          <token name="TextDirection">0</token>
+          <bool name="TextScaled">true</bool>
+          <float name="TextSize">14</float>
+          <Color3 name="TextStrokeColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <float name="TextStrokeTransparency">1</float>
+          <float name="TextTransparency">0.340000004</float>
+          <token name="TextTruncate">0</token>
+          <bool name="TextWrapped">true</bool>
+          <token name="TextXAlignment">1</token>
+          <token name="TextYAlignment">1</token>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>1</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.960000038</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>0.660000026</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">2</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Agony</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa7</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="UIStroke" referent="RBXBCF4FD41B5F249B0A6AEEC273CB8F045">
+        <Properties>
+          <token name="ApplyStrokeMode">1</token>
+          <UDim name="BorderOffset">
+            <S>0</S>
+            <O>0</O>
+          </UDim>
+          <token name="BorderStrokePosition">2</token>
+          <Color3 name="Color">
+            <R>0.568627477</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <bool name="Enabled">true</bool>
+          <token name="LineJoinMode">0</token>
+          <token name="StrokeSizingMode">1</token>
+          <float name="Thickness">0.0399999991</float>
+          <float name="Transparency">0</float>
+          <int name="ZIndex">1</int>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Outer</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa8</UniqueId>
+        </Properties>
+        <Item class="UIGradient" referent="RBX553D42A55E09475BB135877B679C5E11">
+          <Properties>
+            <ColorSequence name="Color">0 1 1 1 0 0.49308 0.188235 0.188235 0.188235 0 1 0.101961 0.101961 0.101961 0 </ColorSequence>
+            <bool name="Enabled">true</bool>
+            <Vector2 name="Offset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="Rotation">90</float>
+            <float name="Scale">1</float>
+            <token name="TileMode">0</token>
+            <NumberSequence name="Transparency">0 1 0 0.679028 0.611765 0 1 0 0 </NumberSequence>
+            <token name="Type">0</token>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">UIGradient</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fa9</UniqueId>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="UIAspectRatioConstraint" referent="RBX31E6E3DE1A684D4A84562817DA74A84E">
+        <Properties>
+          <float name="AspectRatio">5.53999996</float>
+          <token name="AspectType">1</token>
+          <token name="DominantAxis">0</token>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">UIAspectRatioConstraint</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000faa</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="SurfaceAppearance" referent="RBXEE298B6A71A04085B61BF1E2365E2FB2">
+    <Properties>
+      <token name="AlphaMode">0</token>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>1</G>
+        <B>1</B>
+      </Color3>
+      <Content name="ColorMapContent">
+        <uri>rbxassetid://130528276044198</uri>
+      </Content>
+      <Content name="EmissiveMaskContent">
+        <null></null>
+      </Content>
+      <float name="EmissiveStrength">1</float>
+      <Color3 name="EmissiveTint">
+        <R>1</R>
+        <G>1</G>
+        <B>1</B>
+      </Color3>
+      <Content name="MetalnessMapContent">
+        <uri>rbxassetid://92036241085023</uri>
+      </Content>
+      <Content name="NormalMapContent">
+        <uri>rbxassetid://110436087594247</uri>
+      </Content>
+      <token name="ResampleMode">0</token>
+      <Content name="RoughnessMapContent">
+        <uri>rbxassetid://106293436264519</uri>
+      </Content>
+      <int name="SurfaceSlot">-1</int>
+      <Content name="TexturePackContent">
+        <uri>rbxassetid://119426164797389</uri>
+      </Content>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">SurfaceAppearance</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fab</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="MeshPart" referent="RBXBAFB97981651484AA77FE54C0BDDFE0C">
+    <Properties>
+      <bool name="DoubleSided">false</bool>
+      <bool name="HasJointOffset">false</bool>
+      <bool name="HasSkinnedMesh">false</bool>
+      <Vector3 name="InitialSize">
+        <X>42.1600037</X>
+        <Y>28.480196</Y>
+        <Z>1.8684082</Z>
+      </Vector3>
+      <Vector3 name="JointOffset">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <Content name="MeshContent">
+        <uri>rbxassetid://76362508045839</uri>
+      </Content>
+      <BinaryString name="PhysicsData"></BinaryString>
+      <token name="RenderFidelity">0</token>
+      <Content name="TextureContent">
+        <null></null>
+      </Content>
+      <int name="VertexCount">0</int>
+      <SharedString name="AeroMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <token name="FluidFidelityInternal">0</token>
+      <bool name="InertiaMigrated">true</bool>
+      <SharedString name="PhysicalConfigData">+qv2o0HSW+htH+ALwYQpiw==</SharedString>
+      <Vector3 name="UnscaledCofm">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <Vector3 name="UnscaledVolInertiaDiags">
+        <X>152294.844</X>
+        <Y>332956.5</Y>
+        <Z>483946.062</Z>
+      </Vector3>
+      <Vector3 name="UnscaledVolInertiaOffDiags">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <float name="UnscaledVolume">2243.44482</float>
+      <bool name="Anchored">true</bool>
+      <bool name="AudioCanCollide">true</bool>
+      <float name="BackParamA">-0.5</float>
+      <float name="BackParamB">0.5</float>
+      <token name="BackSurface">0</token>
+      <token name="BackSurfaceInput">0</token>
+      <float name="BottomParamA">-0.5</float>
+      <float name="BottomParamB">0.5</float>
+      <token name="BottomSurface">0</token>
+      <token name="BottomSurfaceInput">0</token>
+      <CoordinateFrame name="CFrame">
+        <X>419.513855</X>
+        <Y>60.3843498</Y>
+        <Z>108.751579</Z>
+        <R00>0</R00>
+        <R01>0</R01>
+        <R02>-1</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>1</R20>
+        <R21>0</R21>
+        <R22>0</R22>
+      </CoordinateFrame>
+      <bool name="CanCollide">true</bool>
+      <bool name="CanQuery">true</bool>
+      <bool name="CanTouch">true</bool>
+      <bool name="CastShadow">false</bool>
+      <string name="CollisionGroup">Default</string>
+      <int name="CollisionGroupId">0</int>
+      <Color3uint8 name="Color3uint8">4279308561</Color3uint8>
+      <PhysicalProperties name="CustomPhysicalProperties">
+        <CustomPhysics>false</CustomPhysics>
+      </PhysicalProperties>
+      <bool name="EnableFluidForces">true</bool>
+      <float name="FrontParamA">-0.5</float>
+      <float name="FrontParamB">0.5</float>
+      <token name="FrontSurface">0</token>
+      <token name="FrontSurfaceInput">0</token>
+      <float name="LeftParamA">-0.5</float>
+      <float name="LeftParamB">0.5</float>
+      <token name="LeftSurface">0</token>
+      <token name="LeftSurfaceInput">0</token>
+      <bool name="Locked">false</bool>
+      <bool name="Massless">false</bool>
+      <token name="Material">288</token>
+      <string name="MaterialVariantSerialized"></string>
+      <CoordinateFrame name="PivotOffset">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <float name="Reflectance">0</float>
+      <float name="RightParamA">-0.5</float>
+      <float name="RightParamB">0.5</float>
+      <token name="RightSurface">0</token>
+      <token name="RightSurfaceInput">0</token>
+      <int name="RootPriority">0</int>
+      <Vector3 name="RotVelocity">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <float name="TopParamA">-0.5</float>
+      <float name="TopParamB">0.5</float>
+      <token name="TopSurface">0</token>
+      <token name="TopSurfaceInput">0</token>
+      <float name="Transparency">0</float>
+      <Vector3 name="Velocity">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <Vector3 name="size">
+        <X>11.629878</X>
+        <Y>7.85629034</Y>
+        <Z>0.00100000005</Z>
+      </Vector3>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Screen</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">118320441770519</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fac</UniqueId>
+    </Properties>
+    <Item class="SurfaceGui" referent="RBX5C28F6446C89483188419D3E12C7E859">
+      <Properties>
+        <bool name="AlwaysOnTop">false</bool>
+        <float name="Brightness">1.18499994</float>
+        <Vector2 name="CanvasSize">
+          <X>800</X>
+          <Y>600</Y>
+        </Vector2>
+        <bool name="ClipsDescendants">true</bool>
+        <float name="LightInfluence">0</float>
+        <float name="MaxDistance">1000</float>
+        <float name="PixelsPerStud">70.0000381</float>
+        <token name="SizingMode">1</token>
+        <float name="ToolPunchThroughDistance">0</float>
+        <float name="ZOffset">0</float>
+        <bool name="Active">true</bool>
+        <Ref name="Adornee">null</Ref>
+        <token name="Face">5</token>
+        <bool name="Enabled">true</bool>
+        <token name="InputSinkEnabled">0</token>
+        <bool name="ResetOnSpawn">true</bool>
+        <token name="ZIndexBehavior">1</token>
+        <bool name="AutoLocalize">true</bool>
+        <Ref name="RootLocalizationTable">null</Ref>
+        <token name="SelectionBehaviorDown">0</token>
+        <token name="SelectionBehaviorLeft">0</token>
+        <token name="SelectionBehaviorRight">0</token>
+        <token name="SelectionBehaviorUp">0</token>
+        <bool name="SelectionGroup">false</bool>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">Board</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">458057ce7886265d09dc3a3700001666</UniqueId>
+      </Properties>
+      <Item class="Frame" referent="RBX9CFFF688B3D14459A7F134D4AFA52C6E">
+        <Properties>
+          <token name="Style">0</token>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>1</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>0.309803933</R>
+            <G>0.309803933</G>
+            <B>0.309803933</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">true</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.995000005</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>0.340000004</XS>
+            <XO>0</XO>
+            <YS>0.949999988</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">120</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">PlayerList</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">458057ce7886265d09dc3a3700001667</UniqueId>
+        </Properties>
+        <Item class="ScrollingFrame" referent="RBXAFCD8A55AE7B4388B99546E5AAD9ED33">
+          <Properties>
+            <token name="AutomaticCanvasSize">2</token>
+            <Content name="BottomImageContent">
+              <null></null>
+            </Content>
+            <Vector2 name="CanvasPosition">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <UDim2 name="CanvasSize">
+              <XS>0</XS>
+              <XO>0</XO>
+              <YS>1.20000005</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="ElasticBehavior">2</token>
+            <token name="HorizontalScrollBarInset">0</token>
+            <Content name="MidImageContent">
+              <uri>rbxassetid://88869299518644</uri>
+            </Content>
+            <Color3 name="ScrollBarImageColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="ScrollBarImageTransparency">0.850000024</float>
+            <int name="ScrollBarThickness">18</int>
+            <token name="ScrollingDirection">2</token>
+            <bool name="ScrollingEnabled">true</bool>
+            <Content name="TopImageContent">
+              <null></null>
+            </Content>
+            <token name="VerticalScrollBarInset">1</token>
+            <token name="VerticalScrollBarPosition">0</token>
+            <bool name="Active">true</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>1</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">true</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>1</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">true</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>0.899999976</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">25</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">true</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">ScrollingFrame</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a3700001668</UniqueId>
+          </Properties>
+          <Item class="UICorner" referent="RBX1C9AA66F28BF4C4893A7CB4266798875">
+            <Properties>
+              <UDim name="BottomLeftRadius">
+                <S>0</S>
+                <O>8</O>
+              </UDim>
+              <UDim name="BottomRightRadius">
+                <S>0</S>
+                <O>8</O>
+              </UDim>
+              <UDim name="TopLeftRadius">
+                <S>0</S>
+                <O>8</O>
+              </UDim>
+              <UDim name="TopRightRadius">
+                <S>0</S>
+                <O>8</O>
+              </UDim>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UICorner</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a3700001693</UniqueId>
+            </Properties>
+          </Item>
+          <Item class="UIListLayout" referent="RBXFFA72C0226F444548F8C11449A0C970A">
+            <Properties>
+              <token name="HorizontalFlex">0</token>
+              <token name="ItemLineAlignment">0</token>
+              <UDim name="Padding">
+                <S>0.00499999989</S>
+                <O>0</O>
+              </UDim>
+              <token name="VerticalFlex">0</token>
+              <bool name="Wraps">false</bool>
+              <token name="FillDirection">1</token>
+              <token name="HorizontalAlignment">1</token>
+              <token name="SortOrder">2</token>
+              <token name="VerticalAlignment">1</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIListLayout</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a3700001694</UniqueId>
+            </Properties>
+          </Item>
+          <Item class="Frame" referent="RBX6D8B954BB91C465E9718A6CBC7DB4DE7">
+            <Properties>
+              <token name="Style">0</token>
+              <bool name="Active">false</bool>
+              <Vector2 name="AnchorPoint">
+                <X>0</X>
+                <Y>0</Y>
+              </Vector2>
+              <token name="AutomaticSize">0</token>
+              <Color3 name="BackgroundColor3">
+                <R>0.211764723</R>
+                <G>0.211764723</G>
+                <B>0.211764723</B>
+              </Color3>
+              <float name="BackgroundTransparency">0.449999988</float>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <token name="BorderMode">0</token>
+              <int name="BorderSizePixel">0</int>
+              <bool name="ClipsDescendants">false</bool>
+              <bool name="Draggable">false</bool>
+              <bool name="Interactable">true</bool>
+              <int name="LayoutOrder">-5</int>
+              <Ref name="NextSelectionDown">null</Ref>
+              <Ref name="NextSelectionLeft">null</Ref>
+              <Ref name="NextSelectionRight">null</Ref>
+              <Ref name="NextSelectionUp">null</Ref>
+              <UDim2 name="Position">
+                <XS>0.407765061</XS>
+                <XO>0</XO>
+                <YS>0.112955466</YS>
+                <YO>0</YO>
+              </UDim2>
+              <float name="Rotation">0</float>
+              <bool name="Selectable">false</bool>
+              <Ref name="SelectionImageObject">null</Ref>
+              <int name="SelectionOrder">0</int>
+              <token name="Sink">0</token>
+              <UDim2 name="Size">
+                <XS>1</XS>
+                <XO>0</XO>
+                <YS>0.266233504</YS>
+                <YO>0</YO>
+              </UDim2>
+              <token name="SizeConstraint">0</token>
+              <bool name="Visible">true</bool>
+              <int name="ZIndex">1</int>
+              <bool name="AutoLocalize">true</bool>
+              <Ref name="RootLocalizationTable">null</Ref>
+              <token name="SelectionBehaviorDown">0</token>
+              <token name="SelectionBehaviorLeft">0</token>
+              <token name="SelectionBehaviorRight">0</token>
+              <token name="SelectionBehaviorUp">0</token>
+              <bool name="SelectionGroup">false</bool>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000f9d</UniqueId>
+              <string name="Name">Player</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d2</UniqueId>
+            </Properties>
+            <Item class="ImageLabel" referent="RBXD42A29573CF84713900C2F78BEE39683">
+              <Properties>
+                <Color3 name="ImageColor3">
+                  <R>1</R>
+                  <G>1</G>
+                  <B>1</B>
+                </Color3>
+                <Content name="ImageContent">
+                  <uri>rbxassetid://6150493168</uri>
+                </Content>
+                <Vector2 name="ImageRectOffset">
+                  <X>0</X>
+                  <Y>0</Y>
+                </Vector2>
+                <Vector2 name="ImageRectSize">
+                  <X>0</X>
+                  <Y>0</Y>
+                </Vector2>
+                <float name="ImageTransparency">0.959999979</float>
+                <token name="ResampleMode">0</token>
+                <token name="ScaleType">1</token>
+                <Rect2D name="SliceCenter">
+                  <min>
+                    <X>100</X>
+                    <Y>100</Y>
+                  </min>
+                  <max>
+                    <X>100</X>
+                    <Y>100</Y>
+                  </max>
+                </Rect2D>
+                <float name="SliceScale">0.400000006</float>
+                <UDim2 name="TileSize">
+                  <XS>1</XS>
+                  <XO>0</XO>
+                  <YS>1</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <bool name="Active">false</bool>
+                <Vector2 name="AnchorPoint">
+                  <X>0.5</X>
+                  <Y>0.5</Y>
+                </Vector2>
+                <token name="AutomaticSize">0</token>
+                <Color3 name="BackgroundColor3">
+                  <R>0.639215708</R>
+                  <G>0.635294139</G>
+                  <B>0.647058845</B>
+                </Color3>
+                <float name="BackgroundTransparency">1</float>
+                <Color3 name="BorderColor3">
+                  <R>0.105882354</R>
+                  <G>0.164705887</G>
+                  <B>0.20784314</B>
+                </Color3>
+                <token name="BorderMode">0</token>
+                <int name="BorderSizePixel">0</int>
+                <bool name="ClipsDescendants">false</bool>
+                <bool name="Draggable">false</bool>
+                <bool name="Interactable">true</bool>
+                <int name="LayoutOrder">0</int>
+                <Ref name="NextSelectionDown">null</Ref>
+                <Ref name="NextSelectionLeft">null</Ref>
+                <Ref name="NextSelectionRight">null</Ref>
+                <Ref name="NextSelectionUp">null</Ref>
+                <UDim2 name="Position">
+                  <XS>0.5</XS>
+                  <XO>0</XO>
+                  <YS>0.5</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <float name="Rotation">0</float>
+                <bool name="Selectable">false</bool>
+                <Ref name="SelectionImageObject">null</Ref>
+                <int name="SelectionOrder">0</int>
+                <token name="Sink">0</token>
+                <UDim2 name="Size">
+                  <XS>1</XS>
+                  <XO>0</XO>
+                  <YS>1</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <token name="SizeConstraint">0</token>
+                <bool name="Visible">true</bool>
+                <int name="ZIndex">-10</int>
+                <bool name="AutoLocalize">true</bool>
+                <Ref name="RootLocalizationTable">null</Ref>
+                <token name="SelectionBehaviorDown">0</token>
+                <token name="SelectionBehaviorLeft">0</token>
+                <token name="SelectionBehaviorRight">0</token>
+                <token name="SelectionBehaviorUp">0</token>
+                <bool name="SelectionGroup">false</bool>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000f9e</UniqueId>
+                <string name="Name">Shadow</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d3</UniqueId>
+              </Properties>
+            </Item>
+            <Item class="ImageLabel" referent="RBX3A20E76143484846B293E4FCCC5DF428">
+              <Properties>
+                <Color3 name="ImageColor3">
+                  <R>0</R>
+                  <G>0</G>
+                  <B>0</B>
+                </Color3>
+                <Content name="ImageContent">
+                  <uri>rbxassetid://1180721582</uri>
+                </Content>
+                <Vector2 name="ImageRectOffset">
+                  <X>0</X>
+                  <Y>0</Y>
+                </Vector2>
+                <Vector2 name="ImageRectSize">
+                  <X>0</X>
+                  <Y>0</Y>
+                </Vector2>
+                <float name="ImageTransparency">0.519999981</float>
+                <token name="ResampleMode">1</token>
+                <token name="ScaleType">0</token>
+                <Rect2D name="SliceCenter">
+                  <min>
+                    <X>0</X>
+                    <Y>0</Y>
+                  </min>
+                  <max>
+                    <X>0</X>
+                    <Y>0</Y>
+                  </max>
+                </Rect2D>
+                <float name="SliceScale">1</float>
+                <UDim2 name="TileSize">
+                  <XS>0</XS>
+                  <XO>350</XO>
+                  <YS>0</YS>
+                  <YO>350</YO>
+                </UDim2>
+                <bool name="Active">false</bool>
+                <Vector2 name="AnchorPoint">
+                  <X>0.5</X>
+                  <Y>0.5</Y>
+                </Vector2>
+                <token name="AutomaticSize">0</token>
+                <Color3 name="BackgroundColor3">
+                  <R>1</R>
+                  <G>1</G>
+                  <B>1</B>
+                </Color3>
+                <float name="BackgroundTransparency">1</float>
+                <Color3 name="BorderColor3">
+                  <R>0</R>
+                  <G>0</G>
+                  <B>0</B>
+                </Color3>
+                <token name="BorderMode">0</token>
+                <int name="BorderSizePixel">0</int>
+                <bool name="ClipsDescendants">false</bool>
+                <bool name="Draggable">false</bool>
+                <bool name="Interactable">true</bool>
+                <int name="LayoutOrder">0</int>
+                <Ref name="NextSelectionDown">null</Ref>
+                <Ref name="NextSelectionLeft">null</Ref>
+                <Ref name="NextSelectionRight">null</Ref>
+                <Ref name="NextSelectionUp">null</Ref>
+                <UDim2 name="Position">
+                  <XS>0.5</XS>
+                  <XO>0</XO>
+                  <YS>0.5</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <float name="Rotation">0</float>
+                <bool name="Selectable">false</bool>
+                <Ref name="SelectionImageObject">null</Ref>
+                <int name="SelectionOrder">0</int>
+                <token name="Sink">0</token>
+                <UDim2 name="Size">
+                  <XS>1</XS>
+                  <XO>0</XO>
+                  <YS>1</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <token name="SizeConstraint">0</token>
+                <bool name="Visible">true</bool>
+                <int name="ZIndex">-7</int>
+                <bool name="AutoLocalize">true</bool>
+                <Ref name="RootLocalizationTable">null</Ref>
+                <token name="SelectionBehaviorDown">0</token>
+                <token name="SelectionBehaviorLeft">0</token>
+                <token name="SelectionBehaviorRight">0</token>
+                <token name="SelectionBehaviorUp">0</token>
+                <bool name="SelectionGroup">false</bool>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000f9f</UniqueId>
+                <string name="Name">Vignette</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d4</UniqueId>
+              </Properties>
+            </Item>
+            <Item class="CanvasGroup" referent="RBX7CBC3F9F556D4A4E88170053D8EE29FC">
+              <Properties>
+                <Color3 name="GroupColor3">
+                  <R>1</R>
+                  <G>1</G>
+                  <B>1</B>
+                </Color3>
+                <float name="GroupTransparency">0</float>
+                <bool name="Active">false</bool>
+                <Vector2 name="AnchorPoint">
+                  <X>0.5</X>
+                  <Y>0.5</Y>
+                </Vector2>
+                <token name="AutomaticSize">0</token>
+                <Color3 name="BackgroundColor3">
+                  <R>0.639215708</R>
+                  <G>0.635294139</G>
+                  <B>0.647058845</B>
+                </Color3>
+                <float name="BackgroundTransparency">1</float>
+                <Color3 name="BorderColor3">
+                  <R>0.105882354</R>
+                  <G>0.164705887</G>
+                  <B>0.20784314</B>
+                </Color3>
+                <token name="BorderMode">0</token>
+                <int name="BorderSizePixel">1</int>
+                <bool name="ClipsDescendants">true</bool>
+                <bool name="Draggable">false</bool>
+                <bool name="Interactable">true</bool>
+                <int name="LayoutOrder">0</int>
+                <Ref name="NextSelectionDown">null</Ref>
+                <Ref name="NextSelectionLeft">null</Ref>
+                <Ref name="NextSelectionRight">null</Ref>
+                <Ref name="NextSelectionUp">null</Ref>
+                <UDim2 name="Position">
+                  <XS>0.5</XS>
+                  <XO>0</XO>
+                  <YS>0.5</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <float name="Rotation">0</float>
+                <bool name="Selectable">false</bool>
+                <Ref name="SelectionImageObject">null</Ref>
+                <int name="SelectionOrder">0</int>
+                <token name="Sink">0</token>
+                <UDim2 name="Size">
+                  <XS>1</XS>
+                  <XO>0</XO>
+                  <YS>1</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <token name="SizeConstraint">0</token>
+                <bool name="Visible">true</bool>
+                <int name="ZIndex">-1</int>
+                <bool name="AutoLocalize">true</bool>
+                <Ref name="RootLocalizationTable">null</Ref>
+                <token name="SelectionBehaviorDown">0</token>
+                <token name="SelectionBehaviorLeft">0</token>
+                <token name="SelectionBehaviorRight">0</token>
+                <token name="SelectionBehaviorUp">0</token>
+                <bool name="SelectionGroup">false</bool>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa0</UniqueId>
+                <string name="Name">Container</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d5</UniqueId>
+              </Properties>
+              <Item class="ImageLabel" referent="RBX0E08EF0592A94E83881B8B56C8E15FEA">
+                <Properties>
+                  <Color3 name="ImageColor3">
+                    <R>0.0156862754</R>
+                    <G>0</G>
+                    <B>0</B>
+                  </Color3>
+                  <Content name="ImageContent">
+                    <uri>rbxassetid://1383591885</uri>
+                  </Content>
+                  <Vector2 name="ImageRectOffset">
+                    <X>0</X>
+                    <Y>0</Y>
+                  </Vector2>
+                  <Vector2 name="ImageRectSize">
+                    <X>0</X>
+                    <Y>0</Y>
+                  </Vector2>
+                  <float name="ImageTransparency">0.709999979</float>
+                  <token name="ResampleMode">0</token>
+                  <token name="ScaleType">4</token>
+                  <Rect2D name="SliceCenter">
+                    <min>
+                      <X>0</X>
+                      <Y>0</Y>
+                    </min>
+                    <max>
+                      <X>0</X>
+                      <Y>0</Y>
+                    </max>
+                  </Rect2D>
+                  <float name="SliceScale">1</float>
+                  <UDim2 name="TileSize">
+                    <XS>0</XS>
+                    <XO>350</XO>
+                    <YS>0</YS>
+                    <YO>350</YO>
+                  </UDim2>
+                  <bool name="Active">false</bool>
+                  <Vector2 name="AnchorPoint">
+                    <X>0.5</X>
+                    <Y>0.5</Y>
+                  </Vector2>
+                  <token name="AutomaticSize">0</token>
+                  <Color3 name="BackgroundColor3">
+                    <R>1</R>
+                    <G>1</G>
+                    <B>1</B>
+                  </Color3>
+                  <float name="BackgroundTransparency">1</float>
+                  <Color3 name="BorderColor3">
+                    <R>0</R>
+                    <G>0</G>
+                    <B>0</B>
+                  </Color3>
+                  <token name="BorderMode">0</token>
+                  <int name="BorderSizePixel">0</int>
+                  <bool name="ClipsDescendants">false</bool>
+                  <bool name="Draggable">false</bool>
+                  <bool name="Interactable">true</bool>
+                  <int name="LayoutOrder">0</int>
+                  <Ref name="NextSelectionDown">null</Ref>
+                  <Ref name="NextSelectionLeft">null</Ref>
+                  <Ref name="NextSelectionRight">null</Ref>
+                  <Ref name="NextSelectionUp">null</Ref>
+                  <UDim2 name="Position">
+                    <XS>0.300989091</XS>
+                    <XO>0</XO>
+                    <YS>0.78824079</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                  <float name="Rotation">0</float>
+                  <bool name="Selectable">false</bool>
+                  <Ref name="SelectionImageObject">null</Ref>
+                  <int name="SelectionOrder">0</int>
+                  <token name="Sink">0</token>
+                  <UDim2 name="Size">
+                    <XS>0.999098778</XS>
+                    <XO>0</XO>
+                    <YS>2.56351852</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                  <token name="SizeConstraint">0</token>
+                  <bool name="Visible">true</bool>
+                  <int name="ZIndex">-5</int>
+                  <bool name="AutoLocalize">true</bool>
+                  <Ref name="RootLocalizationTable">null</Ref>
+                  <token name="SelectionBehaviorDown">0</token>
+                  <token name="SelectionBehaviorLeft">0</token>
+                  <token name="SelectionBehaviorRight">0</token>
+                  <token name="SelectionBehaviorUp">0</token>
+                  <bool name="SelectionGroup">false</bool>
+                  <BinaryString name="AttributesSerialize"></BinaryString>
+                  <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                  <bool name="DefinesCapabilities">false</bool>
+                  <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa1</UniqueId>
+                  <string name="Name">Blood</string>
+                  <BinaryString name="SerializedOverrides"></BinaryString>
+                  <int64 name="SourceAssetId">-1</int64>
+                  <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                  <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d6</UniqueId>
+                </Properties>
+              </Item>
+              <Item class="Frame" referent="RBXAC6A718F078443818657D61F14ACFEBC">
+                <Properties>
+                  <token name="Style">0</token>
+                  <bool name="Active">false</bool>
+                  <Vector2 name="AnchorPoint">
+                    <X>0.5</X>
+                    <Y>0.5</Y>
+                  </Vector2>
+                  <token name="AutomaticSize">0</token>
+                  <Color3 name="BackgroundColor3">
+                    <R>0</R>
+                    <G>0</G>
+                    <B>0</B>
+                  </Color3>
+                  <float name="BackgroundTransparency">0.100000001</float>
+                  <Color3 name="BorderColor3">
+                    <R>0</R>
+                    <G>0</G>
+                    <B>0</B>
+                  </Color3>
+                  <token name="BorderMode">0</token>
+                  <int name="BorderSizePixel">0</int>
+                  <bool name="ClipsDescendants">false</bool>
+                  <bool name="Draggable">false</bool>
+                  <bool name="Interactable">true</bool>
+                  <int name="LayoutOrder">0</int>
+                  <Ref name="NextSelectionDown">null</Ref>
+                  <Ref name="NextSelectionLeft">null</Ref>
+                  <Ref name="NextSelectionRight">null</Ref>
+                  <Ref name="NextSelectionUp">null</Ref>
+                  <UDim2 name="Position">
+                    <XS>0.5</XS>
+                    <XO>0</XO>
+                    <YS>0.5</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                  <float name="Rotation">0</float>
+                  <bool name="Selectable">false</bool>
+                  <Ref name="SelectionImageObject">null</Ref>
+                  <int name="SelectionOrder">0</int>
+                  <token name="Sink">0</token>
+                  <UDim2 name="Size">
+                    <XS>1</XS>
+                    <XO>0</XO>
+                    <YS>1</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                  <token name="SizeConstraint">0</token>
+                  <bool name="Visible">true</bool>
+                  <int name="ZIndex">1</int>
+                  <bool name="AutoLocalize">true</bool>
+                  <Ref name="RootLocalizationTable">null</Ref>
+                  <token name="SelectionBehaviorDown">0</token>
+                  <token name="SelectionBehaviorLeft">0</token>
+                  <token name="SelectionBehaviorRight">0</token>
+                  <token name="SelectionBehaviorUp">0</token>
+                  <bool name="SelectionGroup">false</bool>
+                  <BinaryString name="AttributesSerialize"></BinaryString>
+                  <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                  <bool name="DefinesCapabilities">false</bool>
+                  <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa2</UniqueId>
+                  <string name="Name">Selected</string>
+                  <BinaryString name="SerializedOverrides"></BinaryString>
+                  <int64 name="SourceAssetId">-1</int64>
+                  <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                  <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d7</UniqueId>
+                </Properties>
+                <Item class="UIGradient" referent="RBXCF44BD50A13A457C8E86BD87D699D9C3">
+                  <Properties>
+                    <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+                    <bool name="Enabled">true</bool>
+                    <Vector2 name="Offset">
+                      <X>0</X>
+                      <Y>0</Y>
+                    </Vector2>
+                    <float name="Rotation">0</float>
+                    <float name="Scale">1</float>
+                    <token name="TileMode">0</token>
+                    <NumberSequence name="Transparency">0 1 0 0.644501 1 0 0.955243 1 0 0.992327 0.905882 0 1 0 0 </NumberSequence>
+                    <token name="Type">0</token>
+                    <BinaryString name="AttributesSerialize"></BinaryString>
+                    <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                    <bool name="DefinesCapabilities">false</bool>
+                    <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa3</UniqueId>
+                    <string name="Name">UIGradient</string>
+                    <BinaryString name="SerializedOverrides"></BinaryString>
+                    <int64 name="SourceAssetId">-1</int64>
+                    <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                    <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d8</UniqueId>
+                  </Properties>
+                </Item>
+              </Item>
+              <Item class="ImageLabel" referent="RBXD2C3AD9349B142CD9A5419C4DAE46F0F">
+                <Properties>
+                  <Color3 name="ImageColor3">
+                    <R>0.0156862754</R>
+                    <G>0.00392156886</G>
+                    <B>0.00392156886</B>
+                  </Color3>
+                  <Content name="ImageContent">
+                    <uri>rbxassetid://2787218577</uri>
+                  </Content>
+                  <Vector2 name="ImageRectOffset">
+                    <X>0</X>
+                    <Y>0</Y>
+                  </Vector2>
+                  <Vector2 name="ImageRectSize">
+                    <X>0</X>
+                    <Y>0</Y>
+                  </Vector2>
+                  <float name="ImageTransparency">0.0500000007</float>
+                  <token name="ResampleMode">0</token>
+                  <token name="ScaleType">3</token>
+                  <Rect2D name="SliceCenter">
+                    <min>
+                      <X>0</X>
+                      <Y>0</Y>
+                    </min>
+                    <max>
+                      <X>0</X>
+                      <Y>0</Y>
+                    </max>
+                  </Rect2D>
+                  <float name="SliceScale">1</float>
+                  <UDim2 name="TileSize">
+                    <XS>0</XS>
+                    <XO>350</XO>
+                    <YS>0</YS>
+                    <YO>350</YO>
+                  </UDim2>
+                  <bool name="Active">false</bool>
+                  <Vector2 name="AnchorPoint">
+                    <X>0.5</X>
+                    <Y>0.5</Y>
+                  </Vector2>
+                  <token name="AutomaticSize">0</token>
+                  <Color3 name="BackgroundColor3">
+                    <R>1</R>
+                    <G>1</G>
+                    <B>1</B>
+                  </Color3>
+                  <float name="BackgroundTransparency">1</float>
+                  <Color3 name="BorderColor3">
+                    <R>0</R>
+                    <G>0</G>
+                    <B>0</B>
+                  </Color3>
+                  <token name="BorderMode">0</token>
+                  <int name="BorderSizePixel">0</int>
+                  <bool name="ClipsDescendants">false</bool>
+                  <bool name="Draggable">false</bool>
+                  <bool name="Interactable">true</bool>
+                  <int name="LayoutOrder">0</int>
+                  <Ref name="NextSelectionDown">null</Ref>
+                  <Ref name="NextSelectionLeft">null</Ref>
+                  <Ref name="NextSelectionRight">null</Ref>
+                  <Ref name="NextSelectionUp">null</Ref>
+                  <UDim2 name="Position">
+                    <XS>0.91280067</XS>
+                    <XO>0</XO>
+                    <YS>0.588585854</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                  <float name="Rotation">0</float>
+                  <bool name="Selectable">false</bool>
+                  <Ref name="SelectionImageObject">null</Ref>
+                  <int name="SelectionOrder">0</int>
+                  <token name="Sink">0</token>
+                  <UDim2 name="Size">
+                    <XS>0.55600971</XS>
+                    <XO>0</XO>
+                    <YS>3.46053362</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                  <token name="SizeConstraint">0</token>
+                  <bool name="Visible">true</bool>
+                  <int name="ZIndex">-3</int>
+                  <bool name="AutoLocalize">true</bool>
+                  <Ref name="RootLocalizationTable">null</Ref>
+                  <token name="SelectionBehaviorDown">0</token>
+                  <token name="SelectionBehaviorLeft">0</token>
+                  <token name="SelectionBehaviorRight">0</token>
+                  <token name="SelectionBehaviorUp">0</token>
+                  <bool name="SelectionGroup">false</bool>
+                  <BinaryString name="AttributesSerialize"></BinaryString>
+                  <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                  <bool name="DefinesCapabilities">false</bool>
+                  <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa4</UniqueId>
+                  <string name="Name">Color</string>
+                  <BinaryString name="SerializedOverrides"></BinaryString>
+                  <int64 name="SourceAssetId">-1</int64>
+                  <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                  <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247d9</UniqueId>
+                </Properties>
+                <Item class="UIGradient" referent="RBXC1E34700630D4AE2A5D0931807345FF5">
+                  <Properties>
+                    <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+                    <bool name="Enabled">true</bool>
+                    <Vector2 name="Offset">
+                      <X>0</X>
+                      <Y>0</Y>
+                    </Vector2>
+                    <float name="Rotation">0</float>
+                    <float name="Scale">1</float>
+                    <token name="TileMode">0</token>
+                    <NumberSequence name="Transparency">0 0 0 0.741688 1 0 1 1 0 </NumberSequence>
+                    <token name="Type">0</token>
+                    <BinaryString name="AttributesSerialize"></BinaryString>
+                    <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                    <bool name="DefinesCapabilities">false</bool>
+                    <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa5</UniqueId>
+                    <string name="Name">UIGradient</string>
+                    <BinaryString name="SerializedOverrides"></BinaryString>
+                    <int64 name="SourceAssetId">-1</int64>
+                    <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                    <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247da</UniqueId>
+                  </Properties>
+                </Item>
+              </Item>
+            </Item>
+            <Item class="TextLabel" referent="RBXB573834D9AFB4D7B85339436466292CA">
+              <Properties>
+                <Font name="FontFace">
+                  <Family>
+                    <url>rbxasset://fonts/families/SourceSansPro.json</url>
+                  </Family>
+                  <Weight>600</Weight>
+                  <Style>Normal</Style>
+                </Font>
+                <float name="LineHeight">1</float>
+                <string name="LocalizationMatchIdentifier"></string>
+                <string name="LocalizationMatchedSourceText"></string>
+                <int name="MaxVisibleGraphemes">-1</int>
+                <string name="OpenTypeFeatures"></string>
+                <bool name="RichText">true</bool>
+                <string name="Text">IAm &lt;font color="rgb(120,120,120)"&gt;&lt;font size="11"&gt;@SuperGay&lt;/font&gt;&lt;/font&gt; </string>
+                <Color3 name="TextColor3">
+                  <R>0.82745105</R>
+                  <G>0.819607913</G>
+                  <B>0.807843208</B>
+                </Color3>
+                <token name="TextDirection">0</token>
+                <bool name="TextScaled">true</bool>
+                <float name="TextSize">14</float>
+                <Color3 name="TextStrokeColor3">
+                  <R>0</R>
+                  <G>0</G>
+                  <B>0</B>
+                </Color3>
+                <float name="TextStrokeTransparency">1</float>
+                <float name="TextTransparency">0.340000004</float>
+                <token name="TextTruncate">0</token>
+                <bool name="TextWrapped">true</bool>
+                <token name="TextXAlignment">0</token>
+                <token name="TextYAlignment">1</token>
+                <bool name="Active">false</bool>
+                <Vector2 name="AnchorPoint">
+                  <X>0</X>
+                  <Y>0.5</Y>
+                </Vector2>
+                <token name="AutomaticSize">0</token>
+                <Color3 name="BackgroundColor3">
+                  <R>1</R>
+                  <G>1</G>
+                  <B>1</B>
+                </Color3>
+                <float name="BackgroundTransparency">1</float>
+                <Color3 name="BorderColor3">
+                  <R>0</R>
+                  <G>0</G>
+                  <B>0</B>
+                </Color3>
+                <token name="BorderMode">0</token>
+                <int name="BorderSizePixel">0</int>
+                <bool name="ClipsDescendants">false</bool>
+                <bool name="Draggable">false</bool>
+                <bool name="Interactable">true</bool>
+                <int name="LayoutOrder">0</int>
+                <Ref name="NextSelectionDown">null</Ref>
+                <Ref name="NextSelectionLeft">null</Ref>
+                <Ref name="NextSelectionRight">null</Ref>
+                <Ref name="NextSelectionUp">null</Ref>
+                <UDim2 name="Position">
+                  <XS>0.0531568229</XS>
+                  <XO>0</XO>
+                  <YS>0.500000477</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <float name="Rotation">0</float>
+                <bool name="Selectable">false</bool>
+                <Ref name="SelectionImageObject">null</Ref>
+                <int name="SelectionOrder">0</int>
+                <token name="Sink">0</token>
+                <UDim2 name="Size">
+                  <XS>0.699999988</XS>
+                  <XO>0</XO>
+                  <YS>0.5</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <token name="SizeConstraint">0</token>
+                <bool name="Visible">true</bool>
+                <int name="ZIndex">2</int>
+                <bool name="AutoLocalize">true</bool>
+                <Ref name="RootLocalizationTable">null</Ref>
+                <token name="SelectionBehaviorDown">0</token>
+                <token name="SelectionBehaviorLeft">0</token>
+                <token name="SelectionBehaviorRight">0</token>
+                <token name="SelectionBehaviorUp">0</token>
+                <bool name="SelectionGroup">false</bool>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa6</UniqueId>
+                <string name="Name">NameText</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247db</UniqueId>
+              </Properties>
+            </Item>
+            <Item class="TextLabel" referent="RBX2027932223EB40A3ABE05FEE9DA5797B">
+              <Properties>
+                <Font name="FontFace">
+                  <Family>
+                    <url>rbxasset://fonts/families/SourceSansPro.json</url>
+                  </Family>
+                  <Weight>600</Weight>
+                  <Style>Normal</Style>
+                </Font>
+                <float name="LineHeight">1</float>
+                <string name="LocalizationMatchIdentifier"></string>
+                <string name="LocalizationMatchedSourceText"></string>
+                <int name="MaxVisibleGraphemes">-1</int>
+                <string name="OpenTypeFeatures"></string>
+                <bool name="RichText">true</bool>
+                <string name="Text">67</string>
+                <Color3 name="TextColor3">
+                  <R>0.82745105</R>
+                  <G>0.819607913</G>
+                  <B>0.807843208</B>
+                </Color3>
+                <token name="TextDirection">0</token>
+                <bool name="TextScaled">true</bool>
+                <float name="TextSize">14</float>
+                <Color3 name="TextStrokeColor3">
+                  <R>0</R>
+                  <G>0</G>
+                  <B>0</B>
+                </Color3>
+                <float name="TextStrokeTransparency">1</float>
+                <float name="TextTransparency">0.340000004</float>
+                <token name="TextTruncate">0</token>
+                <bool name="TextWrapped">true</bool>
+                <token name="TextXAlignment">1</token>
+                <token name="TextYAlignment">1</token>
+                <bool name="Active">false</bool>
+                <Vector2 name="AnchorPoint">
+                  <X>1</X>
+                  <Y>0.5</Y>
+                </Vector2>
+                <token name="AutomaticSize">0</token>
+                <Color3 name="BackgroundColor3">
+                  <R>1</R>
+                  <G>1</G>
+                  <B>1</B>
+                </Color3>
+                <float name="BackgroundTransparency">1</float>
+                <Color3 name="BorderColor3">
+                  <R>0</R>
+                  <G>0</G>
+                  <B>0</B>
+                </Color3>
+                <token name="BorderMode">0</token>
+                <int name="BorderSizePixel">0</int>
+                <bool name="ClipsDescendants">false</bool>
+                <bool name="Draggable">false</bool>
+                <bool name="Interactable">true</bool>
+                <int name="LayoutOrder">0</int>
+                <Ref name="NextSelectionDown">null</Ref>
+                <Ref name="NextSelectionLeft">null</Ref>
+                <Ref name="NextSelectionRight">null</Ref>
+                <Ref name="NextSelectionUp">null</Ref>
+                <UDim2 name="Position">
+                  <XS>0.960000038</XS>
+                  <XO>0</XO>
+                  <YS>0.5</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <float name="Rotation">0</float>
+                <bool name="Selectable">false</bool>
+                <Ref name="SelectionImageObject">null</Ref>
+                <int name="SelectionOrder">0</int>
+                <token name="Sink">0</token>
+                <UDim2 name="Size">
+                  <XS>0.660000026</XS>
+                  <XO>0</XO>
+                  <YS>0.5</YS>
+                  <YO>0</YO>
+                </UDim2>
+                <token name="SizeConstraint">0</token>
+                <bool name="Visible">true</bool>
+                <int name="ZIndex">2</int>
+                <bool name="AutoLocalize">true</bool>
+                <Ref name="RootLocalizationTable">null</Ref>
+                <token name="SelectionBehaviorDown">0</token>
+                <token name="SelectionBehaviorLeft">0</token>
+                <token name="SelectionBehaviorRight">0</token>
+                <token name="SelectionBehaviorUp">0</token>
+                <bool name="SelectionGroup">false</bool>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa7</UniqueId>
+                <string name="Name">Agony</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247dc</UniqueId>
+              </Properties>
+            </Item>
+            <Item class="UIStroke" referent="RBX33F6713386B541998147F3AB9C430B44">
+              <Properties>
+                <token name="ApplyStrokeMode">1</token>
+                <UDim name="BorderOffset">
+                  <S>0</S>
+                  <O>0</O>
+                </UDim>
+                <token name="BorderStrokePosition">2</token>
+                <Color3 name="Color">
+                  <R>0.568627477</R>
+                  <G>0</G>
+                  <B>0</B>
+                </Color3>
+                <bool name="Enabled">true</bool>
+                <token name="LineJoinMode">0</token>
+                <token name="StrokeSizingMode">1</token>
+                <float name="Thickness">0.0399999991</float>
+                <float name="Transparency">0</float>
+                <int name="ZIndex">1</int>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa8</UniqueId>
+                <string name="Name">Outer</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247dd</UniqueId>
+              </Properties>
+              <Item class="UIGradient" referent="RBX3E8E95CAD9E842C09B3AE497FDDFA17F">
+                <Properties>
+                  <ColorSequence name="Color">0 1 1 1 0 0.49308 0.188235 0.188235 0.188235 0 1 0.101961 0.101961 0.101961 0 </ColorSequence>
+                  <bool name="Enabled">true</bool>
+                  <Vector2 name="Offset">
+                    <X>0</X>
+                    <Y>0</Y>
+                  </Vector2>
+                  <float name="Rotation">90</float>
+                  <float name="Scale">1</float>
+                  <token name="TileMode">0</token>
+                  <NumberSequence name="Transparency">0 1 0 0.679028 0.611765 0 1 0 0 </NumberSequence>
+                  <token name="Type">0</token>
+                  <BinaryString name="AttributesSerialize"></BinaryString>
+                  <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                  <bool name="DefinesCapabilities">false</bool>
+                  <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000fa9</UniqueId>
+                  <string name="Name">UIGradient</string>
+                  <BinaryString name="SerializedOverrides"></BinaryString>
+                  <int64 name="SourceAssetId">-1</int64>
+                  <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                  <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247de</UniqueId>
+                </Properties>
+              </Item>
+            </Item>
+            <Item class="UIAspectRatioConstraint" referent="RBXBFDC7D8A356D4012AB6D6E33FC6AE1F7">
+              <Properties>
+                <float name="AspectRatio">5.53999996</float>
+                <token name="AspectType">1</token>
+                <token name="DominantAxis">0</token>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">6d8ee35507ad2b1109da8ae400000faa</UniqueId>
+                <string name="Name">UIAspectRatioConstraint</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">6f0f4b9f4458e39109e05970000247df</UniqueId>
+              </Properties>
+            </Item>
+          </Item>
+        </Item>
+        <Item class="TextLabel" referent="RBXDEAC80ABF59B4BC79A98B4F23C3422B9">
+          <Properties>
+            <Font name="FontFace">
+              <Family>
+                <url>rbxassetid://12187361378</url>
+              </Family>
+              <Weight>500</Weight>
+              <Style>Normal</Style>
+            </Font>
+            <float name="LineHeight">1</float>
+            <string name="LocalizationMatchIdentifier"></string>
+            <string name="LocalizationMatchedSourceText"></string>
+            <int name="MaxVisibleGraphemes">-1</int>
+            <string name="OpenTypeFeatures"></string>
+            <bool name="RichText">false</bool>
+            <string name="Text">Agony</string>
+            <Color3 name="TextColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <token name="TextDirection">0</token>
+            <bool name="TextScaled">true</bool>
+            <float name="TextSize">14</float>
+            <Color3 name="TextStrokeColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <float name="TextStrokeTransparency">1</float>
+            <float name="TextTransparency">0.709999979</float>
+            <token name="TextTruncate">0</token>
+            <bool name="TextWrapped">true</bool>
+            <token name="TextXAlignment">1</token>
+            <token name="TextYAlignment">1</token>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.0459972024</XS>
+              <XO>0</XO>
+              <YS>0.0599999987</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.85799998</XS>
+              <XO>0</XO>
+              <YS>0.0599999987</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Text</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016bf</UniqueId>
+          </Properties>
+          <Item class="UIPadding" referent="RBX09842B129D784BBE87C62F098B0418E4">
+            <Properties>
+              <UDim name="PaddingBottom">
+                <S>0.100000001</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="PaddingLeft">
+                <S>0</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="PaddingRight">
+                <S>0</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="PaddingTop">
+                <S>0</S>
+                <O>0</O>
+              </UDim>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIPadding</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c0</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="TextLabel" referent="RBX92BCE43368B34AF0A5D035D625A3FA8D">
+          <Properties>
+            <Font name="FontFace">
+              <Family>
+                <url>rbxassetid://12187361378</url>
+              </Family>
+              <Weight>500</Weight>
+              <Style>Normal</Style>
+            </Font>
+            <float name="LineHeight">1</float>
+            <string name="LocalizationMatchIdentifier"></string>
+            <string name="LocalizationMatchedSourceText"></string>
+            <int name="MaxVisibleGraphemes">-1</int>
+            <string name="OpenTypeFeatures"></string>
+            <bool name="RichText">false</bool>
+            <string name="Text">Players</string>
+            <Color3 name="TextColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <token name="TextDirection">0</token>
+            <bool name="TextScaled">true</bool>
+            <float name="TextSize">14</float>
+            <Color3 name="TextStrokeColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <float name="TextStrokeTransparency">1</float>
+            <float name="TextTransparency">0.49000001</float>
+            <token name="TextTruncate">0</token>
+            <bool name="TextWrapped">true</bool>
+            <token name="TextXAlignment">0</token>
+            <token name="TextYAlignment">1</token>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0</X>
+              <Y>1</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.0459972024</XS>
+              <XO>0</XO>
+              <YS>0.0949999988</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.908005595</XS>
+              <XO>0</XO>
+              <YS>0.0799999982</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Text</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c1</UniqueId>
+          </Properties>
+          <Item class="UIPadding" referent="RBX4CE5B0EE85C246E4A0CC33CA6648F19E">
+            <Properties>
+              <UDim name="PaddingBottom">
+                <S>0.100000001</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="PaddingLeft">
+                <S>0</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="PaddingRight">
+                <S>0</S>
+                <O>0</O>
+              </UDim>
+              <UDim name="PaddingTop">
+                <S>0</S>
+                <O>0</O>
+              </UDim>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIPadding</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c2</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item class="Frame" referent="RBXD1A8183E6FE345A287ECFBCDB4E0402C">
+        <Properties>
+          <token name="Style">0</token>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>0.505882382</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.0149999997</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>0.625</XS>
+            <XO>0</XO>
+            <YS>0.949999988</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">10</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">NextMap</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c3</UniqueId>
+        </Properties>
+        <Item class="ImageLabel" referent="RBXB13B636FC4B2460E85265C4065EABB2F">
+          <Properties>
+            <Color3 name="ImageColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <Content name="ImageContent">
+              <uri>rbxassetid://96030781004925</uri>
+            </Content>
+            <Vector2 name="ImageRectOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <Vector2 name="ImageRectSize">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="ImageTransparency">0</float>
+            <token name="ResampleMode">0</token>
+            <token name="ScaleType">4</token>
+            <Rect2D name="SliceCenter">
+              <min>
+                <X>0</X>
+                <Y>0</Y>
+              </min>
+              <max>
+                <X>0</X>
+                <Y>0</Y>
+              </max>
+            </Rect2D>
+            <float name="SliceScale">1</float>
+            <UDim2 name="TileSize">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>1</YS>
+              <YO>0</YO>
+            </UDim2>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>1</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>0.380392194</R>
+              <G>0.380392194</G>
+              <B>0.380392194</B>
+            </Color3>
+            <float name="BackgroundTransparency">0</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>1</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>0.949999988</XS>
+              <XO>0</XO>
+              <YS>0.850000024</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Render</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c4</UniqueId>
+          </Properties>
+          <Item class="UIGradient" referent="RBX514056FBE19E4FB280A5516E39DF6133">
+            <Properties>
+              <ColorSequence name="Color">0 0 0 0 0 0.269896 1 1 1 0 1 1 1 1 0 </ColorSequence>
+              <bool name="Enabled">true</bool>
+              <Vector2 name="Offset">
+                <X>0</X>
+                <Y>0</Y>
+              </Vector2>
+              <float name="Rotation">90</float>
+              <float name="Scale">1</float>
+              <token name="TileMode">0</token>
+              <NumberSequence name="Transparency">0 1 0 0.13555 0.693396 0 0.336317 0 0 0.710997 0 0 0.911765 0.216981 0 1 1 0 </NumberSequence>
+              <token name="Type">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIGradient</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c5</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+        <Item class="UIStroke" referent="RBXD5C7BBB291F949B9BE10E5DBB0AE2FA2">
+          <Properties>
+            <token name="ApplyStrokeMode">1</token>
+            <UDim name="BorderOffset">
+              <S>0</S>
+              <O>0</O>
+            </UDim>
+            <token name="BorderStrokePosition">2</token>
+            <Color3 name="Color">
+              <R>0.372549027</R>
+              <G>0.372549027</G>
+              <B>0.372549027</B>
+            </Color3>
+            <bool name="Enabled">true</bool>
+            <token name="LineJoinMode">2</token>
+            <token name="StrokeSizingMode">1</token>
+            <float name="Thickness">0.00999999978</float>
+            <float name="Transparency">0.920000017</float>
+            <int name="ZIndex">2</int>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Inner</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c6</UniqueId>
+          </Properties>
+        </Item>
+        <Item class="ImageLabel" referent="RBXB89F7397FA7844D7AC6B50CADB6CFC4E">
+          <Properties>
+            <Color3 name="ImageColor3">
+              <R>0.156862751</R>
+              <G>0.156862751</G>
+              <B>0.156862751</B>
+            </Color3>
+            <Content name="ImageContent">
+              <uri>rbxassetid://114912266751778</uri>
+            </Content>
+            <Vector2 name="ImageRectOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <Vector2 name="ImageRectSize">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="ImageTransparency">0.159999996</float>
+            <token name="ResampleMode">0</token>
+            <token name="ScaleType">4</token>
+            <Rect2D name="SliceCenter">
+              <min>
+                <X>154</X>
+                <Y>0</Y>
+              </min>
+              <max>
+                <X>448</X>
+                <Y>600</Y>
+              </max>
+            </Rect2D>
+            <float name="SliceScale">200</float>
+            <UDim2 name="TileSize">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>1</YS>
+              <YO>0</YO>
+            </UDim2>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>0.380392164</R>
+              <G>0.380392164</G>
+              <B>0.380392164</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>1.10000002</XS>
+              <XO>0</XO>
+              <YS>0.300000012</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">-5</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Blood</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c7</UniqueId>
+          </Properties>
+          <Item class="TextLabel" referent="RBX186C0D0AA4604FA38648FA6124ABC771">
+            <Properties>
+              <Font name="FontFace">
+                <Family>
+                  <url>rbxassetid://12187361378</url>
+                </Family>
+                <Weight>600</Weight>
+                <Style>Normal</Style>
+              </Font>
+              <float name="LineHeight">1</float>
+              <string name="LocalizationMatchIdentifier"></string>
+              <string name="LocalizationMatchedSourceText"></string>
+              <int name="MaxVisibleGraphemes">-1</int>
+              <string name="OpenTypeFeatures"></string>
+              <bool name="RichText">false</bool>
+              <string name="Text">Selected Map:</string>
+              <Color3 name="TextColor3">
+                <R>1</R>
+                <G>0.988235295</G>
+                <B>0.972549021</B>
+              </Color3>
+              <token name="TextDirection">0</token>
+              <bool name="TextScaled">true</bool>
+              <float name="TextSize">14</float>
+              <Color3 name="TextStrokeColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <float name="TextStrokeTransparency">1</float>
+              <float name="TextTransparency">0.400000006</float>
+              <token name="TextTruncate">0</token>
+              <bool name="TextWrapped">true</bool>
+              <token name="TextXAlignment">2</token>
+              <token name="TextYAlignment">1</token>
+              <bool name="Active">false</bool>
+              <Vector2 name="AnchorPoint">
+                <X>0.5</X>
+                <Y>0</Y>
+              </Vector2>
+              <token name="AutomaticSize">0</token>
+              <Color3 name="BackgroundColor3">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <float name="BackgroundTransparency">1</float>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <token name="BorderMode">0</token>
+              <int name="BorderSizePixel">0</int>
+              <bool name="ClipsDescendants">false</bool>
+              <bool name="Draggable">false</bool>
+              <bool name="Interactable">true</bool>
+              <int name="LayoutOrder">0</int>
+              <Ref name="NextSelectionDown">null</Ref>
+              <Ref name="NextSelectionLeft">null</Ref>
+              <Ref name="NextSelectionRight">null</Ref>
+              <Ref name="NextSelectionUp">null</Ref>
+              <UDim2 name="Position">
+                <XS>0.5</XS>
+                <XO>0</XO>
+                <YS>0.183487535</YS>
+                <YO>0</YO>
+              </UDim2>
+              <float name="Rotation">0</float>
+              <bool name="Selectable">false</bool>
+              <Ref name="SelectionImageObject">null</Ref>
+              <int name="SelectionOrder">0</int>
+              <token name="Sink">0</token>
+              <UDim2 name="Size">
+                <XS>0.908005595</XS>
+                <XO>0</XO>
+                <YS>0.430000007</YS>
+                <YO>0</YO>
+              </UDim2>
+              <token name="SizeConstraint">0</token>
+              <bool name="Visible">true</bool>
+              <int name="ZIndex">2</int>
+              <bool name="AutoLocalize">true</bool>
+              <Ref name="RootLocalizationTable">null</Ref>
+              <token name="SelectionBehaviorDown">0</token>
+              <token name="SelectionBehaviorLeft">0</token>
+              <token name="SelectionBehaviorRight">0</token>
+              <token name="SelectionBehaviorUp">0</token>
+              <bool name="SelectionGroup">false</bool>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">Text</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c8</UniqueId>
+            </Properties>
+            <Item class="UIPadding" referent="RBX3F1EC93535D0450795BC7AD2EC600C45">
+              <Properties>
+                <UDim name="PaddingBottom">
+                  <S>0.100000001</S>
+                  <O>0</O>
+                </UDim>
+                <UDim name="PaddingLeft">
+                  <S>0</S>
+                  <O>0</O>
+                </UDim>
+                <UDim name="PaddingRight">
+                  <S>0</S>
+                  <O>0</O>
+                </UDim>
+                <UDim name="PaddingTop">
+                  <S>0</S>
+                  <O>0</O>
+                </UDim>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+                <string name="Name">UIPadding</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016c9</UniqueId>
+              </Properties>
+            </Item>
+          </Item>
+          <Item class="TextLabel" referent="RBX9C9519C930E147949D3CF82FD9B7275D">
+            <Properties>
+              <Font name="FontFace">
+                <Family>
+                  <url>rbxassetid://12187361378</url>
+                </Family>
+                <Weight>400</Weight>
+                <Style>Normal</Style>
+              </Font>
+              <float name="LineHeight">1</float>
+              <string name="LocalizationMatchIdentifier"></string>
+              <string name="LocalizationMatchedSourceText"></string>
+              <int name="MaxVisibleGraphemes">-1</int>
+              <string name="OpenTypeFeatures"></string>
+              <bool name="RichText">false</bool>
+              <string name="Text">Buni</string>
+              <Color3 name="TextColor3">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <token name="TextDirection">0</token>
+              <bool name="TextScaled">true</bool>
+              <float name="TextSize">14</float>
+              <Color3 name="TextStrokeColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <float name="TextStrokeTransparency">1</float>
+              <float name="TextTransparency">0.639999986</float>
+              <token name="TextTruncate">0</token>
+              <bool name="TextWrapped">true</bool>
+              <token name="TextXAlignment">2</token>
+              <token name="TextYAlignment">0</token>
+              <bool name="Active">false</bool>
+              <Vector2 name="AnchorPoint">
+                <X>0.5</X>
+                <Y>0</Y>
+              </Vector2>
+              <token name="AutomaticSize">0</token>
+              <Color3 name="BackgroundColor3">
+                <R>1</R>
+                <G>1</G>
+                <B>1</B>
+              </Color3>
+              <float name="BackgroundTransparency">1</float>
+              <Color3 name="BorderColor3">
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+              </Color3>
+              <token name="BorderMode">0</token>
+              <int name="BorderSizePixel">0</int>
+              <bool name="ClipsDescendants">false</bool>
+              <bool name="Draggable">false</bool>
+              <bool name="Interactable">true</bool>
+              <int name="LayoutOrder">0</int>
+              <Ref name="NextSelectionDown">null</Ref>
+              <Ref name="NextSelectionLeft">null</Ref>
+              <Ref name="NextSelectionRight">null</Ref>
+              <Ref name="NextSelectionUp">null</Ref>
+              <UDim2 name="Position">
+                <XS>0.5</XS>
+                <XO>0</XO>
+                <YS>0.475000024</YS>
+                <YO>0</YO>
+              </UDim2>
+              <float name="Rotation">0</float>
+              <bool name="Selectable">false</bool>
+              <Ref name="SelectionImageObject">null</Ref>
+              <int name="SelectionOrder">0</int>
+              <token name="Sink">0</token>
+              <UDim2 name="Size">
+                <XS>0.908005595</XS>
+                <XO>0</XO>
+                <YS>0.289999992</YS>
+                <YO>0</YO>
+              </UDim2>
+              <token name="SizeConstraint">0</token>
+              <bool name="Visible">true</bool>
+              <int name="ZIndex">1</int>
+              <bool name="AutoLocalize">true</bool>
+              <Ref name="RootLocalizationTable">null</Ref>
+              <token name="SelectionBehaviorDown">0</token>
+              <token name="SelectionBehaviorLeft">0</token>
+              <token name="SelectionBehaviorRight">0</token>
+              <token name="SelectionBehaviorUp">0</token>
+              <bool name="SelectionGroup">false</bool>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">Name</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016ca</UniqueId>
+            </Properties>
+            <Item class="UIPadding" referent="RBXD0F7568FECF8468B8322D7FC38196A94">
+              <Properties>
+                <UDim name="PaddingBottom">
+                  <S>0.100000001</S>
+                  <O>0</O>
+                </UDim>
+                <UDim name="PaddingLeft">
+                  <S>0</S>
+                  <O>0</O>
+                </UDim>
+                <UDim name="PaddingRight">
+                  <S>0</S>
+                  <O>0</O>
+                </UDim>
+                <UDim name="PaddingTop">
+                  <S>0</S>
+                  <O>0</O>
+                </UDim>
+                <BinaryString name="AttributesSerialize"></BinaryString>
+                <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+                <bool name="DefinesCapabilities">false</bool>
+                <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+                <string name="Name">UIPadding</string>
+                <BinaryString name="SerializedOverrides"></BinaryString>
+                <int64 name="SourceAssetId">-1</int64>
+                <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+                <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016cb</UniqueId>
+              </Properties>
+            </Item>
+          </Item>
+        </Item>
+        <Item class="UIGradient" referent="RBX9817E6CCC3CF43669EE4199DBA1316E0">
+          <Properties>
+            <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+            <bool name="Enabled">true</bool>
+            <Vector2 name="Offset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="Rotation">0</float>
+            <float name="Scale">1</float>
+            <token name="TileMode">0</token>
+            <NumberSequence name="Transparency">0 1 0 0.386189 0.141509 0 1 0 0 </NumberSequence>
+            <token name="Type">0</token>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">UIGradient</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016cc</UniqueId>
+          </Properties>
+        </Item>
+        <Item class="ImageLabel" referent="RBXF0F4EC29ED7E45C8B7193FA47135DA6F">
+          <Properties>
+            <Color3 name="ImageColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <Content name="ImageContent">
+              <uri>rbxassetid://6150493168</uri>
+            </Content>
+            <Vector2 name="ImageRectOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <Vector2 name="ImageRectSize">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="ImageTransparency">0.839999974</float>
+            <token name="ResampleMode">0</token>
+            <token name="ScaleType">1</token>
+            <Rect2D name="SliceCenter">
+              <min>
+                <X>100</X>
+                <Y>100</Y>
+              </min>
+              <max>
+                <X>100</X>
+                <Y>100</Y>
+              </max>
+            </Rect2D>
+            <float name="SliceScale">0.400000006</float>
+            <UDim2 name="TileSize">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>1</YS>
+              <YO>0</YO>
+            </UDim2>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>0.639215708</R>
+              <G>0.635294139</G>
+              <B>0.647058845</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0.105882354</R>
+              <G>0.164705887</G>
+              <B>0.20784314</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0.5</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>1.04999995</XS>
+              <XO>0</XO>
+              <YS>1.04999995</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">20</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Glow</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016cd</UniqueId>
+          </Properties>
+          <Item class="UIGradient" referent="RBX32E02788FD44430DAFB09EA97D5E8D52">
+            <Properties>
+              <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+              <bool name="Enabled">true</bool>
+              <Vector2 name="Offset">
+                <X>0</X>
+                <Y>0</Y>
+              </Vector2>
+              <float name="Rotation">77</float>
+              <float name="Scale">1</float>
+              <token name="TileMode">0</token>
+              <NumberSequence name="Transparency">0 0 0 0.0511509 0.495283 0 0.199488 0.754717 0 0.492327 1 0 0.792839 0.764151 0 0.94757 0.476415 0 1 0 0 </NumberSequence>
+              <token name="Type">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIGradient</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016ce</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item class="CanvasGroup" referent="RBXE66C8699B3A645658485350AE4D6D4DA">
+        <Properties>
+          <Color3 name="GroupColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="GroupTransparency">0</float>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">true</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">-10</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Static</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016cf</UniqueId>
+        </Properties>
+        <Item class="ImageLabel" referent="RBX415A86A15BFF41498389056A7E2F70ED">
+          <Properties>
+            <Color3 name="ImageColor3">
+              <R>0.623529434</R>
+              <G>0.623529434</G>
+              <B>0.623529434</B>
+            </Color3>
+            <Content name="ImageContent">
+              <uri>rbxassetid://184251462</uri>
+            </Content>
+            <Vector2 name="ImageRectOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <Vector2 name="ImageRectSize">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="ImageTransparency">0.280000001</float>
+            <token name="ResampleMode">0</token>
+            <token name="ScaleType">2</token>
+            <Rect2D name="SliceCenter">
+              <min>
+                <X>0</X>
+                <Y>0</Y>
+              </min>
+              <max>
+                <X>0</X>
+                <Y>0</Y>
+              </max>
+            </Rect2D>
+            <float name="SliceScale">1</float>
+            <UDim2 name="TileSize">
+              <XS>0</XS>
+              <XO>170</XO>
+              <YS>0</YS>
+              <YO>170</YO>
+            </UDim2>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0.5</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">180</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>8</XS>
+              <XO>0</XO>
+              <YS>1</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">-100</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Static</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d0</UniqueId>
+          </Properties>
+          <Item class="LocalScript" referent="RBX8276CACA83914DFD8A3D91DF9E06DAA0">
+            <Properties>
+              <ProtectedString name="Source"><![CDATA[
+while true do
+    script.Parent.Rotation = 0
+    script.Parent.Size = UDim2.new(math.random(1, 10), 0, 1, 0)
+    task.wait(0.01)
+    script.Parent.Rotation = 180
+    task.wait(0.01)
+    script.Parent.Size = UDim2.new(math.random(1, 10), 0, 1, 0)
+end
+]]></ProtectedString>
+              <bool name="Disabled">false</bool>
+              <Content name="LinkedSource">
+                <null></null>
+              </Content>
+              <token name="RunContext">0</token>
+              <string name="ScriptGuid">{B3B3FC45-EBFC-4181-BF69-CEDCAC46732A}</string>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">LocalScript</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d1</UniqueId>
+            </Properties>
+          </Item>
+          <Item class="UIGradient" referent="RBX846F57A22F12407ABE61BA739BD6E42B">
+            <Properties>
+              <ColorSequence name="Color">0 1 1 1 0 1 1 1 1 0 </ColorSequence>
+              <bool name="Enabled">true</bool>
+              <Vector2 name="Offset">
+                <X>0</X>
+                <Y>0</Y>
+              </Vector2>
+              <float name="Rotation">90</float>
+              <float name="Scale">1</float>
+              <token name="TileMode">0</token>
+              <NumberSequence name="Transparency">0 0 0 0.512788 0.778302 0 1 0 0 </NumberSequence>
+              <token name="Type">0</token>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">UIGradient</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d2</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item class="ImageLabel" referent="RBX194AF8CF4F5B4FD7B66DEA74C4425E69">
+        <Properties>
+          <Color3 name="ImageColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <Content name="ImageContent">
+            <uri>rbxassetid://11826352128</uri>
+          </Content>
+          <Vector2 name="ImageRectOffset">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <Vector2 name="ImageRectSize">
+            <X>0</X>
+            <Y>0</Y>
+          </Vector2>
+          <float name="ImageTransparency">0</float>
+          <token name="ResampleMode">0</token>
+          <token name="ScaleType">1</token>
+          <Rect2D name="SliceCenter">
+            <min>
+              <X>56</X>
+              <Y>44</Y>
+            </min>
+            <max>
+              <X>760</X>
+              <Y>752</Y>
+            </max>
+          </Rect2D>
+          <float name="SliceScale">0.150000006</float>
+          <UDim2 name="TileSize">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>0</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>0.380392164</R>
+            <G>0.380392164</G>
+            <B>0.380392164</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">false</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>0</XO>
+            <YS>0</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">-10</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Blood</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d3</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="CanvasGroup" referent="RBX8B26301D125547A4BAD8A54C8605B789">
+        <Properties>
+          <Color3 name="GroupColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="GroupTransparency">0</float>
+          <bool name="Active">false</bool>
+          <Vector2 name="AnchorPoint">
+            <X>0.5</X>
+            <Y>0.5</Y>
+          </Vector2>
+          <token name="AutomaticSize">0</token>
+          <Color3 name="BackgroundColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <float name="BackgroundTransparency">1</float>
+          <Color3 name="BorderColor3">
+            <R>1</R>
+            <G>1</G>
+            <B>1</B>
+          </Color3>
+          <token name="BorderMode">0</token>
+          <int name="BorderSizePixel">0</int>
+          <bool name="ClipsDescendants">true</bool>
+          <bool name="Draggable">false</bool>
+          <bool name="Interactable">true</bool>
+          <int name="LayoutOrder">0</int>
+          <Ref name="NextSelectionDown">null</Ref>
+          <Ref name="NextSelectionLeft">null</Ref>
+          <Ref name="NextSelectionRight">null</Ref>
+          <Ref name="NextSelectionUp">null</Ref>
+          <UDim2 name="Position">
+            <XS>0.5</XS>
+            <XO>0</XO>
+            <YS>0.5</YS>
+            <YO>0</YO>
+          </UDim2>
+          <float name="Rotation">0</float>
+          <bool name="Selectable">false</bool>
+          <Ref name="SelectionImageObject">null</Ref>
+          <int name="SelectionOrder">0</int>
+          <token name="Sink">0</token>
+          <UDim2 name="Size">
+            <XS>1</XS>
+            <XO>0</XO>
+            <YS>1</YS>
+            <YO>0</YO>
+          </UDim2>
+          <token name="SizeConstraint">0</token>
+          <bool name="Visible">true</bool>
+          <int name="ZIndex">100</int>
+          <bool name="AutoLocalize">true</bool>
+          <Ref name="RootLocalizationTable">null</Ref>
+          <token name="SelectionBehaviorDown">0</token>
+          <token name="SelectionBehaviorLeft">0</token>
+          <token name="SelectionBehaviorRight">0</token>
+          <token name="SelectionBehaviorUp">0</token>
+          <bool name="SelectionGroup">false</bool>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="DefinesCapabilities">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <string name="Name">Static2</string>
+          <BinaryString name="SerializedOverrides"></BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+          <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d4</UniqueId>
+        </Properties>
+        <Item class="ImageLabel" referent="RBXB228C196EA2A461C98EE478E8A0058AE">
+          <Properties>
+            <Color3 name="ImageColor3">
+              <R>0.623529434</R>
+              <G>0.623529434</G>
+              <B>0.623529434</B>
+            </Color3>
+            <Content name="ImageContent">
+              <uri>rbxassetid://184251462</uri>
+            </Content>
+            <Vector2 name="ImageRectOffset">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <Vector2 name="ImageRectSize">
+              <X>0</X>
+              <Y>0</Y>
+            </Vector2>
+            <float name="ImageTransparency">0.800000012</float>
+            <token name="ResampleMode">0</token>
+            <token name="ScaleType">2</token>
+            <Rect2D name="SliceCenter">
+              <min>
+                <X>0</X>
+                <Y>0</Y>
+              </min>
+              <max>
+                <X>0</X>
+                <Y>0</Y>
+              </max>
+            </Rect2D>
+            <float name="SliceScale">1</float>
+            <UDim2 name="TileSize">
+              <XS>0</XS>
+              <XO>170</XO>
+              <YS>0</YS>
+              <YO>170</YO>
+            </UDim2>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">1</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>0.5</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>2.29999995</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">-100</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Static</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d5</UniqueId>
+          </Properties>
+        </Item>
+        <Item class="Frame" referent="RBXFE6CF474344E4EE083099C5F28857B84">
+          <Properties>
+            <token name="Style">0</token>
+            <bool name="Active">false</bool>
+            <Vector2 name="AnchorPoint">
+              <X>0.5</X>
+              <Y>0.5</Y>
+            </Vector2>
+            <token name="AutomaticSize">0</token>
+            <Color3 name="BackgroundColor3">
+              <R>1</R>
+              <G>1</G>
+              <B>1</B>
+            </Color3>
+            <float name="BackgroundTransparency">0.970000029</float>
+            <Color3 name="BorderColor3">
+              <R>0</R>
+              <G>0</G>
+              <B>0</B>
+            </Color3>
+            <token name="BorderMode">0</token>
+            <int name="BorderSizePixel">0</int>
+            <bool name="ClipsDescendants">false</bool>
+            <bool name="Draggable">false</bool>
+            <bool name="Interactable">true</bool>
+            <int name="LayoutOrder">0</int>
+            <Ref name="NextSelectionDown">null</Ref>
+            <Ref name="NextSelectionLeft">null</Ref>
+            <Ref name="NextSelectionRight">null</Ref>
+            <Ref name="NextSelectionUp">null</Ref>
+            <UDim2 name="Position">
+              <XS>0.5</XS>
+              <XO>0</XO>
+              <YS>1.29999995</YS>
+              <YO>0</YO>
+            </UDim2>
+            <float name="Rotation">0</float>
+            <bool name="Selectable">false</bool>
+            <Ref name="SelectionImageObject">null</Ref>
+            <int name="SelectionOrder">0</int>
+            <token name="Sink">0</token>
+            <UDim2 name="Size">
+              <XS>1</XS>
+              <XO>0</XO>
+              <YS>0.0900000036</YS>
+              <YO>0</YO>
+            </UDim2>
+            <token name="SizeConstraint">0</token>
+            <bool name="Visible">true</bool>
+            <int name="ZIndex">1</int>
+            <bool name="AutoLocalize">true</bool>
+            <Ref name="RootLocalizationTable">null</Ref>
+            <token name="SelectionBehaviorDown">0</token>
+            <token name="SelectionBehaviorLeft">0</token>
+            <token name="SelectionBehaviorRight">0</token>
+            <token name="SelectionBehaviorUp">0</token>
+            <bool name="SelectionGroup">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="DefinesCapabilities">false</bool>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <string name="Name">Line</string>
+            <BinaryString name="SerializedOverrides"></BinaryString>
+            <int64 name="SourceAssetId">-1</int64>
+            <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+            <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d6</UniqueId>
+          </Properties>
+          <Item class="LocalScript" referent="RBXB45ED7069F07441C9800123B526357F7">
+            <Properties>
+              <ProtectedString name="Source"><![CDATA[
+
+local TweenService = game:GetService("TweenService")
+while true do
+    script.Parent.Position = UDim2.new(0.5, 0, -0.3, 0)
+    TweenService:Create(script.Parent, TweenInfo.new(4, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), {Position = UDim2.new(0.5, 0, 1.3, 0)}):Play()
+    task.wait(math.random(4, 10))
+end
+]]></ProtectedString>
+              <bool name="Disabled">false</bool>
+              <Content name="LinkedSource">
+                <null></null>
+              </Content>
+              <token name="RunContext">0</token>
+              <string name="ScriptGuid">{32AB2346-D376-4668-A180-AD88DF8E6293}</string>
+              <BinaryString name="AttributesSerialize"></BinaryString>
+              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+              <bool name="DefinesCapabilities">false</bool>
+              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+              <string name="Name">Animate</string>
+              <BinaryString name="SerializedOverrides"></BinaryString>
+              <int64 name="SourceAssetId">-1</int64>
+              <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+              <UniqueId name="UniqueId">458057ce7886265d09dc3a37000016d7</UniqueId>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="MeshPart" referent="RBX93B8D9B55F254A37B2042ADCAB143CB7">
+    <Properties>
+      <bool name="DoubleSided">false</bool>
+      <bool name="HasJointOffset">false</bool>
+      <bool name="HasSkinnedMesh">false</bool>
+      <Vector3 name="InitialSize">
+        <X>50.0000153</X>
+        <Y>34.3341408</Y>
+        <Z>4.87496185</Z>
+      </Vector3>
+      <Vector3 name="JointOffset">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <Content name="MeshContent">
+        <uri>rbxassetid://96417280201424</uri>
+      </Content>
+      <BinaryString name="PhysicsData"></BinaryString>
+      <token name="RenderFidelity">0</token>
+      <Content name="TextureContent">
+        <null></null>
+      </Content>
+      <int name="VertexCount">0</int>
+      <SharedString name="AeroMeshData">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <token name="FluidFidelityInternal">0</token>
+      <bool name="InertiaMigrated">true</bool>
+      <SharedString name="PhysicalConfigData">+qv2o0HSW+htH+ALwYQpiw==</SharedString>
+      <Vector3 name="UnscaledCofm">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <Vector3 name="UnscaledVolInertiaDiags">
+        <X>838700.5</X>
+        <Y>1760092.38</Y>
+        <Z>2565644.75</Z>
+      </Vector3>
+      <Vector3 name="UnscaledVolInertiaOffDiags">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <float name="UnscaledVolume">8368.88379</float>
+      <bool name="Anchored">true</bool>
+      <bool name="AudioCanCollide">true</bool>
+      <float name="BackParamA">-0.5</float>
+      <float name="BackParamB">0.5</float>
+      <token name="BackSurface">0</token>
+      <token name="BackSurfaceInput">0</token>
+      <float name="BottomParamA">-0.5</float>
+      <float name="BottomParamB">0.5</float>
+      <token name="BottomSurface">0</token>
+      <token name="BottomSurfaceInput">0</token>
+      <CoordinateFrame name="CFrame">
+        <X>419.748993</X>
+        <Y>60.3656845</Y>
+        <Z>108.748497</Z>
+        <R00>0</R00>
+        <R01>0</R01>
+        <R02>-1</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>1</R20>
+        <R21>0</R21>
+        <R22>0</R22>
+      </CoordinateFrame>
+      <bool name="CanCollide">true</bool>
+      <bool name="CanQuery">true</bool>
+      <bool name="CanTouch">true</bool>
+      <bool name="CastShadow">true</bool>
+      <string name="CollisionGroup">Default</string>
+      <int name="CollisionGroupId">0</int>
+      <Color3uint8 name="Color3uint8">4285857792</Color3uint8>
+      <PhysicalProperties name="CustomPhysicalProperties">
+        <CustomPhysics>false</CustomPhysics>
+      </PhysicalProperties>
+      <bool name="EnableFluidForces">true</bool>
+      <float name="FrontParamA">-0.5</float>
+      <float name="FrontParamB">0.5</float>
+      <token name="FrontSurface">0</token>
+      <token name="FrontSurfaceInput">0</token>
+      <float name="LeftParamA">-0.5</float>
+      <float name="LeftParamB">0.5</float>
+      <token name="LeftSurface">0</token>
+      <token name="LeftSurfaceInput">0</token>
+      <bool name="Locked">false</bool>
+      <bool name="Massless">false</bool>
+      <token name="Material">256</token>
+      <string name="MaterialVariantSerialized"></string>
+      <CoordinateFrame name="PivotOffset">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <float name="Reflectance">0</float>
+      <float name="RightParamA">-0.5</float>
+      <float name="RightParamB">0.5</float>
+      <token name="RightSurface">0</token>
+      <token name="RightSurfaceInput">0</token>
+      <int name="RootPriority">0</int>
+      <Vector3 name="RotVelocity">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <float name="TopParamA">-0.5</float>
+      <float name="TopParamB">0.5</float>
+      <token name="TopSurface">0</token>
+      <token name="TopSurfaceInput">0</token>
+      <float name="Transparency">0</float>
+      <Vector3 name="Velocity">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <Vector3 name="size">
+        <X>13.7925529</X>
+        <Y>9.47110653</Y>
+        <Z>1.34476292</Z>
+      </Vector3>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">TV Rim</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">88585860431385</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fad</UniqueId>
+    </Properties>
+    <Item class="SurfaceAppearance" referent="RBXCD18B637F4814DFCB1AF5FBD241160D7">
+      <Properties>
+        <token name="AlphaMode">0</token>
+        <Color3 name="Color">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <Content name="ColorMapContent">
+          <uri>rbxassetid://76148461295220</uri>
+        </Content>
+        <Content name="EmissiveMaskContent">
+          <null></null>
+        </Content>
+        <float name="EmissiveStrength">1</float>
+        <Color3 name="EmissiveTint">
+          <R>1</R>
+          <G>1</G>
+          <B>1</B>
+        </Color3>
+        <Content name="MetalnessMapContent">
+          <uri>rbxassetid://90428302599982</uri>
+        </Content>
+        <Content name="NormalMapContent">
+          <uri>rbxassetid://90792749781867</uri>
+        </Content>
+        <token name="ResampleMode">0</token>
+        <Content name="RoughnessMapContent">
+          <uri>rbxassetid://128301921850765</uri>
+        </Content>
+        <int name="SurfaceSlot">-1</int>
+        <Content name="TexturePackContent">
+          <uri>rbxassetid://131881743641695</uri>
+        </Content>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">SurfaceAppearance</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fae</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="Part" referent="RBX1FC139DA91514F6C815624E7C428283B">
+    <Properties>
+      <token name="shape">1</token>
+      <token name="formFactorRaw">1</token>
+      <bool name="Anchored">true</bool>
+      <bool name="AudioCanCollide">true</bool>
+      <float name="BackParamA">-0.5</float>
+      <float name="BackParamB">0.5</float>
+      <token name="BackSurface">0</token>
+      <token name="BackSurfaceInput">0</token>
+      <float name="BottomParamA">-0.5</float>
+      <float name="BottomParamB">0.5</float>
+      <token name="BottomSurface">0</token>
+      <token name="BottomSurfaceInput">0</token>
+      <CoordinateFrame name="CFrame">
+        <X>419.549011</X>
+        <Y>60.2902908</Y>
+        <Z>108.610832</Z>
+        <R00>-0.00597286224</R00>
+        <R01>-0.999982119</R01>
+        <R02>0</R02>
+        <R10>0.999982119</R10>
+        <R11>-0.00597286224</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <bool name="CanCollide">false</bool>
+      <bool name="CanQuery">false</bool>
+      <bool name="CanTouch">false</bool>
+      <bool name="CastShadow">false</bool>
+      <string name="CollisionGroup">Default</string>
+      <int name="CollisionGroupId">0</int>
+      <Color3uint8 name="Color3uint8">4289003520</Color3uint8>
+      <PhysicalProperties name="CustomPhysicalProperties">
+        <CustomPhysics>false</CustomPhysics>
+      </PhysicalProperties>
+      <bool name="EnableFluidForces">true</bool>
+      <float name="FrontParamA">-0.5</float>
+      <float name="FrontParamB">0.5</float>
+      <token name="FrontSurface">0</token>
+      <token name="FrontSurfaceInput">0</token>
+      <float name="LeftParamA">-0.5</float>
+      <float name="LeftParamB">0.5</float>
+      <token name="LeftSurface">0</token>
+      <token name="LeftSurfaceInput">0</token>
+      <bool name="Locked">false</bool>
+      <bool name="Massless">false</bool>
+      <token name="Material">288</token>
+      <string name="MaterialVariantSerialized"></string>
+      <CoordinateFrame name="PivotOffset">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <float name="Reflectance">0</float>
+      <float name="RightParamA">-0.5</float>
+      <float name="RightParamB">0.5</float>
+      <token name="RightSurface">0</token>
+      <token name="RightSurfaceInput">0</token>
+      <int name="RootPriority">0</int>
+      <Vector3 name="RotVelocity">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <float name="TopParamA">-0.5</float>
+      <float name="TopParamB">0.5</float>
+      <token name="TopSurface">0</token>
+      <token name="TopSurfaceInput">0</token>
+      <float name="Transparency">1</float>
+      <Vector3 name="Velocity">
+        <X>0</X>
+        <Y>0</Y>
+        <Z>0</Z>
+      </Vector3>
+      <Vector3 name="size">
+        <X>8.77805805</X>
+        <Y>0.4953143</Y>
+        <Z>13.2497339</Z>
+      </Vector3>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <bool name="DefinesCapabilities">false</bool>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <string name="Name">Red Dynamic Lighting</string>
+      <BinaryString name="SerializedOverrides"></BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+      <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000faf</UniqueId>
+    </Properties>
+    <Item class="SurfaceLight" referent="RBXE6C76D97123240799B46D5E05ECF9082">
+      <Properties>
+        <float name="Angle">81</float>
+        <token name="Face">4</token>
+        <float name="Range">30</float>
+        <float name="Brightness">1</float>
+        <Color3 name="Color">
+          <R>1</R>
+          <G>0.0901960805</G>
+          <B>0.0901960805</B>
+        </Color3>
+        <bool name="Enabled">true</bool>
+        <bool name="Shadows">true</bool>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="DefinesCapabilities">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <string name="Name">SurfaceLight</string>
+        <BinaryString name="SerializedOverrides"></BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+        <UniqueId name="UniqueId">6d8ee35507ad2b1109da8ae400000fb0</UniqueId>
+      </Properties>
+    </Item>
+  </Item>
+</Item>
+<SharedStrings>
+  <SharedString md5="C56EemIzlPkOoBaA69+l2A==">V2FsbA==</SharedString>
+  <SharedString md5="EB3l0QdgDqkxHtwNqOQCbQ==">Q09NQkFUAEVuYWJsZWRDbGllbnRNb3ZlbWVudABTbG93U3RvcA==</SharedString>
+  <SharedString md5="E6EQfuJYek5+EkfnrykJnA==">Rmlyc3RQZXJzb25WaXNpYmxlAEludmlz</SharedString>
+  <SharedString md5="GY4QruwUgK0+vtXdUQBikw==">VFJBUA==</SharedString>
+  <SharedString md5="IPVWnf7WYG/fNUCV5NnTVQ==">Tm9GYWNl</SharedString>
+  <SharedString md5="I5pVKsBVNUzHFUvhvdu+0A==">Um9vZg==</SharedString>
+  <SharedString md5="I7PLuRwQ9o5EBmtkdLAbnw==">UmJ4RGVmYXVsdFZvaWNlRW1pdHRlcg==</SharedString>
+  <SharedString md5="KphNwuFLTQqCXaKJbyF/PQ==">Q1NHUEhTCAAAAAIAKLUv/WCcBH0QAMQQCwAAAG+yDhgAWQEAACw0BQAA6sn/wQBC+L7gcwjC
+G8X/QT7YcwhCUG63KAq8Z7XPs1Rbd92iuLotLSi8blHuu21poXLbVZRu+SyFxV0X5XdbLQCy
+vgAAgLcAwzxAYI85pNi/PtqudxJAlg6JuM5/9mwIQYTLf8GPNdDYOpNOrcxzCEFoYwrXv2DP
+PEAI8bNdQIsvVgtAHGWtH3KIFNA4dwhBI9aExdRziEGFinELQPOQ70BZO4D52T5w+otAACDN
+uh8p/p9BISn4voerzMSto1qqzEHr0X+F/59mY62KdRV+oi2xzMKtzEH9CN+OGdGwETs48xAA
+raA58007APBBO0QR4zwAAJC3YhaRQYC+qKEOYUlS2GM3sFIgYpM2QWiGCEyFaTPnvoPjTuDS
++AD/WHJJuvlSNFAdaBYUmx2Pkrod3gcpcWb7ZGI6zjFnAYxf6NActkb1SkgWtoUJnODqK1/K
+Kci+OmjOTY/0UMC3Or11btqG/hv32iKM8+ab9Y8dFgYLG8K7rbhaScxFjgb2OUnhD8NW676W
+yZo18jXhkbYIV8xrhJ/oTfxM7GjY3n4op/zoqueTuXN4F1vfnmD5L95NHuCyUqNUxSPoHGz2
+si9WDSwdWkfTZnLsenpo9guXP+Vlj+0YcZIpKNYOI4sd4lR/Z4Ga3VcnY5CTHnIc39ksVC6o
+s5HNw8hGq5gC</SharedString>
+  <SharedString md5="Lc/D9QCV42XgIzgRG0t4HQ==">Q09NQkFUAENhbnRNb3ZlAEN1dHNjZW5lAEVuYWJsZWRDbGllbnRNb3ZlbWVudA==</SharedString>
+  <SharedString md5="M6Dpq1ghTUSVSDtDPRq/NQ==">Q29sbGlzaW9u</SharedString>
+  <SharedString md5="NdXpBL/RTDn/X00WyCzlCg==">RG91YmxlRG9vcg==</SharedString>
+  <SharedString md5="Nzz0CpcxxRqQjjxy4riIHQ==">U21hcnRCb25l</SharedString>
+  <SharedString md5="PDg+MlDgLCQSRcJGfuILfA==">TXVzaWM=</SharedString>
+  <SharedString md5="P0ETwws7GE6O8wsccCWRrw==">VFJVRV9CQVJSSUVS</SharedString>
+  <SharedString md5="QRg2RYJW9wDM7CvGQQmePA==">R2VuZXJhdG9y</SharedString>
+  <SharedString md5="Q7KUq153w4m52Tgkth/RSQ==">RW5hYmxlZENsaWVudE1vdmVtZW50</SharedString>
+  <SharedString md5="Y7yvTm63lLp0ZAp8hHET2w==">U0tJTg==</SharedString>
+  <SharedString md5="abIwyzcCXprZp1YFcFf8ww==">RG9vcg==</SharedString>
+  <SharedString md5="fjoBFEV5n7S6drgohs1Cnw==">U2lkZVRhc2tEb29y</SharedString>
+  <SharedString md5="gPqJkhjioTiwSW6GGSsXoQ==">Tk9NVUZGTEVS</SharedString>
+  <SharedString md5="iqGVEE7V6K94MMugr+4Esw==">UmFnZG9sbFVuYWZmZWN0ZWQ=</SharedString>
+  <SharedString md5="jhvOILCiDkddAzVaDZ6Drg==">RG9vckNvbGxpc2lvbgBXYWxs</SharedString>
+  <SharedString md5="lEMZgsPsgngJF+PNkq5a7g==">VG9nZ2xl</SharedString>
+  <SharedString md5="mb3/Y5vlby2F5VpjKyXS4w==">RkFO</SharedString>
+  <SharedString md5="m5qsmmDCUv1rwJu1nSncZg==">QUxBUk0=</SharedString>
+  <SharedString md5="pmFQxmBSg+4LKp2rAfvsdA==">RU1PVEU=</SharedString>
+  <SharedString md5="xyIiqot6eoybXgaorUtejQ==">QVJDQURFRkxJQ0tFUg==</SharedString>
+  <SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+  <SharedString md5="0/rr+BwebHFMOThoDxyWYQ==">AQAAABUAAAACAAAAKTgvAAUAAAAAAAADAAAAWFlWIAMAAAAAAAAEAAAAPz8/MAMAAAAAAAAF
+AAAAimFJUAMAAAAAAAAGAAAAf2lpEAUAAAAAAAAHAAAArJRsEAIAAAAAAAAIAAAALzAxgAMA
+AAAAAAAJAAAA3eTlEAYAAAAAAAAKAAAA6/3/MAUAAAAAAAALAAAAHqUGkAMAAAAAAAAMAAAA
+g3lpQAUAAAAAAAANAAAAAAAAFAMAAAAAAAAOAAAAIzIZUAUAAAAAAAAPAAAA/xhDJAMAAAAA
+AAAQAAAAAEwGYAUAAAAAAAARAAAAbIdEcAMAAAAAAAASAAAAzNLfAAYAAAAAAAATAAAAOi4g
+BAUAAAAAAAAUAAAA///+cAUAAAAAAAAVAAAA//PANAMAAAAAAAAWAAAAj5CHRAMAAAAAAAA=</SharedString>
+  <SharedString md5="2gwLmHBpjt4l6c/1Ie/1Ew==">QmFy</SharedString>
+  <SharedString md5="7WrBnpkR5QjmVJpYwb6EHw==">Q0hBUkFDVEVS</SharedString>
+  <SharedString md5="+qv2o0HSW+htH+ALwYQpiw==">Q1NHUEhTAAAAAEJMT0NL</SharedString>
+  <SharedString md5="+xZ8yndEdfKWQYNYWd2/FQ==">Rmlyc3RQZXJzb25WaXNpYmxl</SharedString>
+  <SharedString md5="/EYv6kX6WQpWqpMmKQWJ/Q==">QVNTRVQ=</SharedString>
+</SharedStrings>
+</roblox>
