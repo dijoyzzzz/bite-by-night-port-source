@@ -1,6 +1,11 @@
 -- Bite by Night: Prototype loader
 -- Shared config first, then server round logic or client HUD.
 
+-- The legacy prototype must not run inside the full port gamemode.
+if engine and engine.ActiveGamemode and engine.ActiveGamemode() == "bitebynight" then
+    return
+end
+
 if SERVER then
     AddCSLuaFile("bbn/sh_config.lua")
     AddCSLuaFile("bbn/cl_hud.lua")
