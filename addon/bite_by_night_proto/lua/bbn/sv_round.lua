@@ -18,10 +18,12 @@ local function sendNotice(ply, text, duration)
     duration = duration or 4
     if IsValid(ply) then
         ply:ChatPrint("[BBN] " .. text)
-        net.Start("BBN_Notice")
-        net.WriteString(text)
-        net.WriteFloat(duration)
-        net.Send(ply)
+        if not ply:IsBot() then
+            net.Start("BBN_Notice")
+            net.WriteString(text)
+            net.WriteFloat(duration)
+            net.Send(ply)
+        end
     else
         for _, target in ipairs(player.GetAll()) do
             target:ChatPrint("[BBN] " .. text)
@@ -304,11 +306,12 @@ function BBN.StartRound(initiator, forcedHumanRole)
     end
 
     local humans = player.GetHumans()
+    local minPlayers = math.max(2, CFG.MinPlayers or 2)
 
-    if #players < 2 or #humans < 1 then
+    if #players < minPlayers or #humans < 1 then
         BBN.Notify(initiator, string.format(
-            "Нужно минимум 2 участника (люди или боты) и хотя бы 1 человек (сейчас участников: %d, людей: %d).",
-            #players, #humans), 6)
+            "Нужно минимум %d участника (люди или боты) и хотя бы 1 человек (сейчас участников: %d, людей: %d).",
+            minPlayers, #players, #humans), 6)
         return false
     end
 

@@ -35,7 +35,8 @@ end
 -- bbn_startbot killer     -> человек убийца, бот выживший
 -- bbn_startbot survivor   -> человек выживший, бот убийца
 concommand.Add("bbn_startbot", function(ply, _, args)
-    if IsValid(ply) and not ply:IsAdmin() then
+    if IsValid(ply) and not ply:IsAdmin() and not ply:IsListenServerHost() then
+        BBN.Notify(ply, "Команда доступна только администратору или хосту сервера.", 4)
         return
     end
 
