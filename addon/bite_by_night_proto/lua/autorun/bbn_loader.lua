@@ -16,6 +16,7 @@ include("bbn/sh_config.lua")
 
 if SERVER then
     include("bbn/sv_round.lua")
+    include("bbn/sv_bots.lua")
 else
     include("bbn/cl_hud.lua")
 end

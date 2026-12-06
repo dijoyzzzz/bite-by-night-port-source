@@ -62,16 +62,6 @@ function BBN.FindKiller()
     end
 end
 
-local function eligiblePlayers()
-    local list = {}
-    for _, ply in ipairs(player.GetAll()) do
-        if IsValid(ply) and ply:IsPlayer() and not ply:IsBot() then
-            table.insert(list, ply)
-        end
-    end
-    return list
-end
-
 function BBN.ClearStun(ply)
     if not IsValid(ply) then return end
     ply.BBNStunUntil = nil
@@ -294,15 +284,67 @@ function BBN.ResetToWaiting()
     broadcastState()
 end
 
-function BBN.StartRound(initiator)
+function BBN.StartRound(initiator, forcedHumanRole)
+    -- bbn_startbot вызывает BBN.StartRound(humanRole)
+    if isstring(initiator) then
+        forcedHumanRole = initiator
+        initiator = nil
+    end
+
     if BBN.RoundState ~= STATE.WAITING then
         BBN.Notify(initiator, "Раунд уже идёт. Используйте bbn_stop для остановки.", 4)
         return false
     end
 
-    local players = eligiblePlayers()
-    if #players < CFG.MinPlayers then
-        BBN.Notify(initiator, string.format("Нужно минимум %d игроков (сейчас %d).", CFG.MinPlayers, #players), 5)
+    local players = {}
+    for _, ply in ipairs(player.GetAll()) do
+        if IsValid(ply) and ply:IsPlayer() then
+            table.insert(players, ply)
+        end
+    end
+
+    local humans = player.GetHumans()
+
+    if #players < 2 or #humans < 1 then
+        BBN.Notify(initiator, string.format(
+            "Нужно минимум 2 участника (люди или боты) и хотя бы 1 человек (сейчас участников: %d, людей: %d).",
+            #players, #humans), 6)
+        return false
+    end
+
+    local killer
+
+    if (forcedHumanRole == ROLE.KILLER or forcedHumanRole == ROLE.SURVIVOR) and #humans == 1 then
+        local human = humans[1]
+        local opposite
+
+        for _, ply in ipairs(players) do
+            if ply ~= human and ply:IsBot() then
+                opposite = ply
+                break
+            end
+        end
+
+        if not opposite then
+            for _, ply in ipairs(players) do
+                if ply ~= human then
+                    opposite = ply
+                    break
+                end
+            end
+        end
+
+        if forcedHumanRole == ROLE.KILLER then
+            killer = human
+        else
+            killer = opposite
+        end
+    else
+        killer = players[math.random(#players)]
+    end
+
+    if not IsValid(killer) then
+        BBN.Notify(initiator, "Не удалось выбрать убийцу.", 4)
         return false
     end
 
@@ -314,10 +356,11 @@ function BBN.StartRound(initiator)
     BBN.RoundPlayers = {}
     BBN.SpawnAssignments = {}
 
-    local killer = players[math.random(#players)]
+    local survivorCount = 0
     for _, ply in ipairs(players) do
         local role = ply == killer and ROLE.KILLER or ROLE.SURVIVOR
         local cfg = BBN.GetConfigForRole(role)
+        if role == ROLE.SURVIVOR then survivorCount = survivorCount + 1 end
         BBN.RoundPlayers[ply] = role
         ply.BBNRole = role
         ply.BBNDead = false
@@ -333,13 +376,14 @@ function BBN.StartRound(initiator)
         ply:SetNWBool("BBN_Sprinting", false)
     end
 
-    local survivorCount = #players - 1
     BBN.NotifyAll(string.format("Раунд #%d: Springtrap — %s. Выживших: %d. Старт через %d сек.",
         BBN.RoundNumber, killer:Nick(), survivorCount, CFG.StartDelay), 6)
-    BBN.Notify(killer, "Вы — SPRINGTRAP. ЛКМ: удар, ПКМ: капкан. Shift: бег.", 7)
+    if not killer:IsBot() then
+        BBN.Notify(killer, "Вы — SPRINGTRAP. ЛКМ: удар, ПКМ: капкан. Shift: бег.", 7)
+    end
 
     for _, ply in ipairs(players) do
-        if BBN.RoundPlayers[ply] == ROLE.SURVIVOR then
+        if BBN.RoundPlayers[ply] == ROLE.SURVIVOR and not ply:IsBot() then
             BBN.Notify(ply, "Вы — SECURITY GUARD. ЛКМ: тазер (удерживайте), R: камеры. Shift: бег.", 7)
         end
     end

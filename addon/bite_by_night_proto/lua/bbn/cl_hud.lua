@@ -101,14 +101,6 @@ local function drawBar(x, y, width, height, fraction, fillColor, label, valueTex
     drawText(valueText, "BBN_Tiny", x + width - 7, y + 2, Color(255, 255, 255), "right")
 end
 
-local function countHumans()
-    local count = 0
-    for _, ply in ipairs(player.GetAll()) do
-        if IsValid(ply) and not ply:IsBot() then count = count + 1 end
-    end
-    return count
-end
-
 local function drawReveal(ply, sw, sh)
     local left = BBN.Client.revealUntil - CurTime()
     local pos = BBN.Client.revealPos
@@ -156,7 +148,7 @@ hook.Add("HUDPaint", "BBN_HUDPaint", function()
 
     local stateText
     if state == BBN.State.WAITING then
-        stateText = string.format("ОЖИДАНИЕ • bbn_start (%d/%d)", countHumans(), BBN.Config.MinPlayers)
+        stateText = "ОЖИДАНИЕ • bbn_start / bbn_startbot"
     elseif state == BBN.State.STARTING then
         stateText = "ПОДГОТОВКА • " .. math.max(0, BBN.Client.timeLeft) .. " сек."
     elseif state == BBN.State.ACTIVE then
